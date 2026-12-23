@@ -1,0 +1,90 @@
+{
+  "priority_leagues": [
+    {
+      "id": "epl",
+      "name_ch": "英格蘭超級聯賽",
+      "keywords": ["English Premier", "英格蘭超級", "英超"],
+      "tier": 1
+    },
+    {
+      "id": "ucl",
+      "name_ch": "歐洲聯賽冠軍盃",
+      "keywords": ["Champions League", "UE Champions", "歐聯", "冠軍盃"],
+      "tier": 1
+    },
+    {
+      "id": "laliga",
+      "name_ch": "西班牙甲組聯賽",
+      "keywords": ["Spanish Division 1", "西班牙甲組", "西甲"],
+      "tier": 1
+    },
+    {
+      "id": "seriea",
+      "name_ch": "意大利甲組聯賽",
+      "keywords": ["Italian Division 1", "意大利甲組", "意甲"],
+      "tier": 1
+    },
+    {
+      "id": "bundesliga",
+      "name_ch": "德國甲組聯賽",
+      "keywords": ["German Division 1", "德國甲組", "德甲"],
+      "tier": 1
+    },
+    {
+      "id": "ligue1",
+      "name_ch": "法國甲組聯賽",
+      "keywords": ["French Division 1", "法國甲組", "法甲"],
+      "tier": 1
+    },
+    {
+      "id": "uel",
+      "name_ch": "歐霸盃 / 歐協聯",
+      "keywords": ["Europa League", "Conference League", "歐霸", "歐協"],
+      "tier": 2
+    },
+    {
+      "id": "j1",
+      "name_ch": "日本職業聯賽 / 天皇盃",
+      "keywords": ["Japanese Division 1", "日本職業", "天皇盃", "日職"],
+      "tier": 2
+    },
+    {
+      "id": "aleague",
+      "name_ch": "澳洲職業聯賽",
+      "keywords": ["A-League", "澳洲職業", "澳職"],
+      "tier": 2
+    },
+    {
+      "id": "eredivisie",
+      "name_ch": "荷蘭甲組聯賽",
+      "keywords": ["Dutch Division 1", "荷蘭甲組", "荷甲"],
+      "tier": 2
+    },
+    {
+      "id": "championship",
+      "name_ch": "英格蘭冠軍聯賽",
+      "keywords": ["English Championship", "英格蘭冠軍", "英冠"],
+      "tier": 2
+    },
+    {
+      "id": "portugal",
+      "name_ch": "葡萄牙超級聯賽",
+      "keywords": ["Portuguese Premier", "葡萄牙超級", "葡超"],
+      "tier": 2
+    }
+  ],
+  "markets": [
+    { "code": "FHL", "name_ch": "半場入球大細", "short_ch": "半入球", "group": "goals" },
+    { "code": "HIL", "name_ch": "全場入球大細", "short_ch": "全入球", "group": "goals" },
+    { "code": "FCH", "name_ch": "半場角球大細", "short_ch": "半角球", "group": "corners" },
+    { "code": "CHL", "name_ch": "全場角球大細", "short_ch": "全角球", "group": "corners" }
+  ],
+  "alert_rules": {
+    "line_move_threshold": 0.5,
+    "odds_move_threshold": 0.12,
+    "min_minutes_between_reports": 50,
+    "max_matches_in_dashboard": 40,
+    "max_picks_in_discord": 6,
+    "recent_days_history": 14
+  }
+}

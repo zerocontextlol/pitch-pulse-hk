@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitchPulse HK — 足球賽前數據與大細盤分析</title>
+  <meta name="description" content="參考香港賽馬會官方賽事數據，主力分析半/全場入球大細（FHL / HIL）及半/全場角球大細（FCH / CHL）的自動化數據儀表板。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">PP</div>
+        <div>
+          <h1>PitchPulse HK</h1>
+          <p class="subtitle">足球賽前數據分析 · 半/全場入球與角球大細</p>
+        </div>
+      </div>
+      <div class="status-pill" id="updatedAt">載入中...</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Strip -->
+    <section class="kpi-grid" id="kpiGrid">
+      <div class="kpi-card">
+        <span class="kpi-label">開售分析賽事</span>
+        <strong class="kpi-value" id="kpiMatches">—</strong>
+        <span class="kpi-sub" id="kpiTier1">—</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">半場 / 全場入球均線</span>
+        <strong class="kpi-value" id="kpiGoals">—</strong>
+        <span class="kpi-sub">FHL / HIL</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">半場 / 全場角球均線</span>
+        <strong class="kpi-value" id="kpiCorners">—</strong>
+        <span class="kpi-sub">FCH / CHL</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">偵測盤口異動</span>
+        <strong class="kpi-value" id="kpiShifts">—</strong>
+        <span class="kpi-sub" id="kpiTempo">—</span>
+      </div>
+    </section>
+
+    <!-- AI / Quant Report Hero -->
+    <section class="panel report-panel">
+      <div class="panel-header">
+        <div>
+          <span class="badge" id="reportSource">分析報告</span>
+          <h2 id="reportHeadline">正在載入最新分析...</h2>
+        </div>
+        <span class="tempo-chip" id="tempoChip">—</span>
+      </div>
+      <p class="report-summary" id="reportSummary"></p>
+      <ul class="drivers-list" id="driversList"></ul>
+    </section>
+
+    <!-- Core O/U Picks -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>四大核心項目精選（FHL / HIL / FCH / CHL）</h2>
+        <div class="filter-tabs" id="pickFilters">
+          <button class="tab active" data-market="ALL">全部</button>
+          <button class="tab" data-market="GOALS">⚽ 入球大細</button>
+          <button class="tab" data-market="CORNERS">🚩 角球大細</button>
+          <button class="tab" data-market="FHL">半入球</button>
+          <button class="tab" data-market="HIL">全入球</button>
+          <button class="tab" data-market="FCH">半角球</button>
+          <button class="tab" data-market="CHL">全角球</button>
+        </div>
+      </div>
+      <div class="picks-grid" id="picksGrid"></div>
+    </section>
+
+    <!-- Shifts Alert Banner -->
+    <section class="panel" id="shiftsSection" hidden>
+      <div class="panel-header">
+        <h2>盤口異動偵測</h2>
+      </div>
+      <div class="shifts-list" id="shiftsList"></div>
+    </section>
+
+    <!-- Full HKJC Fixture Table -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>HKJC 即時賽事與大細線一覽</h2>
+        <input type="search" id="searchInput" class="search-input" placeholder="搜尋隊名 / 聯賽 / FB編號..." />
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>賽事 / 開賽 (HKT)</th>
+              <th>盤口 (讓球 / 主和客)</th>
+              <th>半入球 (FHL)</th>
+              <th>全入球 (HIL)</th>
+              <th>半角球 (FCH)</th>
+              <th>全角球 (CHL)</th>
+              <th>近況均線 (球 / 角)</th>
+            </tr>
+          </thead>
+          <tbody id="matchesBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- History Strip -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>近期更新紀錄</h2>
+      </div>
+      <div class="history-list" id="historyList"></div>
+    </section>
+
+    <footer class="footer">
+      <p id="riskWatch">以上內容僅供足球數據與統計分析參考，不構成任何財務或投資建議。</p>
+      <p class="footer-meta">PitchPulse HK · 資料參考：香港賽馬會官方 GraphQL 數據接口 · GitHub Actions 自動化更新</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
