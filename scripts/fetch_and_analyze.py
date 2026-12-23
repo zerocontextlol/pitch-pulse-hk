@@ -623,12 +623,23 @@ def build_rule_based_report(matches: list[dict[str, Any]], shifts: list[dict[str
             )
 
     candidates.sort(key=lambda x: x[0], reverse=True)
-    # Diversify across the 4 markets (FHL, HIL, FCH, CHL)
+    # Two-pass diversification: guarantee all 4 pillars (FHL, HIL, FCH, CHL) appear first
     picks: list[dict[str, Any]] = []
     seen_match_market: set[tuple[str, str]] = set()
     market_counts: dict[str, int] = defaultdict(int)
+    for target_market in CORE_MARKETS:
+        for _, p in candidates:
+            if p["market"] != target_market:
+                continue
+            key = (p["front_end_id"], p["market"])
+            if key in seen_match_market:
+                continue
+            picks.append(p)
+            seen_match_market.add(key)
+            market_counts[p["market"]] += 1
+            break
     for _, p in candidates:
-        if len(picks) >= 6:
+        if len(picks) >= 8:
             break
         key = (p["front_end_id"], p["market"])
         if key in seen_match_market:
@@ -699,7 +710,7 @@ def run_gemini_analysis(
 
 嚴格規則：
 1. 只可以引用下面 JSON 提供嘅真實數字、賠率、中位線、讓球線同賽果統計，絕對唔好虛構數據或球隊近況。
-2. 主力分析四大項目：FHL（半場入球大細）、HIL（全場入球大細）、FCH（半場角球大細）、CHL（全場角球大細），並必須參考 HAD 主客和、HDC 讓球、HHA 及 market_signals 作交叉印證。
+2. 主力分析四大項目：FHL（半場入球大細）、HIL（全場入球大細）、FCH（半場角球大細）、CHL（全場角球大細），並必須參考 HAD 主客和、HDC 讓球、HHA 及 market_signals 作交叉印證。picks 必須覆蓋晒全部四項（每項最少 1 場、共 4–8 場），唔可以偏重單一市場。
 3. 項目名稱及內容避免使用 gamble / bet 等字眼，保持純數據分析角度。
 4. 只輸出純 JSON，唔好加 markdown code fence。
 
@@ -780,7 +791,7 @@ def send_discord_webhook(
 
     goals_lines = []
     corners_lines = []
-    for p in report.get("picks", [])[:6]:
+    for p in report.get("picks", [])[:8]:
         ctx_line = f"> 盤口參考：{p['context_tag']}\n" if p.get("context_tag") else ""
         line_str = (
             f"**{p['front_end_id']}** {p['match']} ({p['kickoff_hkt']})\n"

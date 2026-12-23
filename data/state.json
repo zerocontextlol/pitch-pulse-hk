@@ -318,26 +318,26 @@
       "FHL": {
         "line": "1.5",
         "line_value": 1.5,
-        "high_odds": 2.5,
-        "low_odds": 1.46
+        "high_odds": 2.88,
+        "low_odds": 1.35
       },
       "HIL": {
         "line": "2.5",
         "line_value": 2.5,
-        "high_odds": 1.73,
-        "low_odds": 1.98
+        "high_odds": 1.8,
+        "low_odds": 1.9
       },
       "FCH": {
-        "line": "4.5",
-        "line_value": 4.5,
-        "high_odds": 1.94,
-        "low_odds": 1.76
+        "line": "3.5",
+        "line_value": 3.5,
+        "high_odds": 1.61,
+        "low_odds": 2.17
       },
       "CHL": {
-        "line": "9.5",
-        "line_value": 9.5,
-        "high_odds": 1.86,
-        "low_odds": 1.84
+        "line": "8.5",
+        "line_value": 8.5,
+        "high_odds": 1.68,
+        "low_odds": 2.05
       }
     },
     "FB0882": {

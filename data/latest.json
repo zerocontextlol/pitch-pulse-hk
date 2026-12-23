@@ -184,6 +184,22 @@
         "confidence": "HIGH",
         "thesis": "近況均總角球 17.0 高於中位線 10.5；角球預期偏高（CHL 中位線 10.5）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
+      },
+      {
+        "front_end_id": "FB1103",
+        "match": "熱刺 vs 般尼茅夫",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "12/26 23:00",
+        "market": "FCH",
+        "market_ch": "半場角球大細",
+        "line": "5.5",
+        "direction": "細",
+        "odds": 1.57,
+        "fair_prob": 58.9,
+        "context_tag": "讓球 [0.0/-0.5] · 主44.3%/和26.1%/客29.6%",
+        "confidence": "HIGH",
+        "thesis": "去水隱含機率 58.9%；半/全入球線比 0.60 偏高，早段入球空間大",
+        "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       }
     ],
     "watchlist_notes": [
@@ -1374,6 +1390,7 @@
       },
       "market_signals": [
         "開放對攻訊號：讓球貼近但入球線偏高（≥3.0）",
+        "均勢膠著局（和局去水機率 28.1%），留意上半場試探（FHL 偏細）",
         "半/全入球線比 0.71 偏高，早段入球空間大",
         "半/全角球線比 0.64 偏高，上半場邊路壓迫強",
         "角球預期偏高（CHL 中位線 16.5）"
@@ -1403,7 +1420,7 @@
       "front_end_id": "FB0893",
       "kickoff_iso": "2026-12-23T18:00:00.000+08:00",
       "kickoff_hkt": "12/23 18:00",
-      "status": "PREEVENT",
+      "status": "FIRSTHALF",
       "tier": 2,
       "tier_label": "日本職業聯賽 / 天皇盃",
       "tournament_ch": "日本天皇盃",
@@ -1416,46 +1433,46 @@
         "FHL": {
           "line": "1.5",
           "line_value": 1.5,
-          "high_odds": 2.5,
-          "low_odds": 1.46,
-          "high_prob": 36.9,
-          "low_prob": 63.1,
-          "overround": 8.49,
+          "high_odds": 2.88,
+          "low_odds": 1.35,
+          "high_prob": 31.9,
+          "low_prob": 68.1,
+          "overround": 8.8,
           "inplay": true,
-          "alt_lines_count": 3
+          "alt_lines_count": 5
         },
         "HIL": {
           "line": "2.5",
           "line_value": 2.5,
-          "high_odds": 1.73,
-          "low_odds": 1.98,
-          "high_prob": 53.4,
-          "low_prob": 46.6,
-          "overround": 8.31,
+          "high_odds": 1.8,
+          "low_odds": 1.9,
+          "high_prob": 51.4,
+          "low_prob": 48.6,
+          "overround": 8.19,
           "inplay": true,
           "alt_lines_count": 3
         },
         "FCH": {
-          "line": "4.5",
-          "line_value": 4.5,
-          "high_odds": 1.94,
-          "low_odds": 1.76,
-          "high_prob": 47.6,
-          "low_prob": 52.4,
-          "overround": 8.36,
+          "line": "3.5",
+          "line_value": 3.5,
+          "high_odds": 1.61,
+          "low_odds": 2.17,
+          "high_prob": 57.4,
+          "low_prob": 42.6,
+          "overround": 8.19,
           "inplay": true,
-          "alt_lines_count": 3
+          "alt_lines_count": 4
         },
         "CHL": {
-          "line": "9.5",
-          "line_value": 9.5,
-          "high_odds": 1.86,
-          "low_odds": 1.84,
-          "high_prob": 49.7,
-          "low_prob": 50.3,
-          "overround": 8.11,
+          "line": "8.5",
+          "line_value": 8.5,
+          "high_odds": 1.68,
+          "low_odds": 2.05,
+          "high_prob": 55.0,
+          "low_prob": 45.0,
+          "overround": 8.3,
           "inplay": true,
-          "alt_lines_count": 3
+          "alt_lines_count": 5
         }
       },
       "context": {
@@ -1485,15 +1502,15 @@
       ],
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
-        "corners_ht_ft_ratio": 0.47,
-        "proj_ft_goals": 2.5,
-        "proj_ht_goals": 1.0,
-        "proj_ft_corners": 13.0,
-        "proj_ht_corners": 6.5,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": 0.0,
-        "corners_delta": 3.5
+        "corners_ht_ft_ratio": 0.41,
+        "proj_ft_goals": null,
+        "proj_ht_goals": null,
+        "proj_ft_corners": null,
+        "proj_ht_corners": null,
+        "sample_goals": 0,
+        "sample_corners": 0,
+        "goals_delta": null,
+        "corners_delta": null
       },
       "live": null
     },
@@ -1684,14 +1701,14 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.43,
         "corners_ht_ft_ratio": 0.39,
-        "proj_ft_goals": 2.5,
+        "proj_ft_goals": 2.0,
         "proj_ht_goals": 0.0,
-        "proj_ft_corners": 13.0,
-        "proj_ht_corners": 6.5,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": -1.0,
-        "corners_delta": 1.5
+        "proj_ft_corners": 19.0,
+        "proj_ht_corners": 11.0,
+        "sample_goals": 1,
+        "sample_corners": 1,
+        "goals_delta": -1.5,
+        "corners_delta": 7.5
       },
       "live": null
     },
@@ -1784,14 +1801,14 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 2.0,
-        "proj_ht_goals": 1.5,
-        "proj_ft_corners": 11.0,
-        "proj_ht_corners": 5.0,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": -0.5,
-        "corners_delta": 0.5
+        "proj_ft_goals": null,
+        "proj_ht_goals": null,
+        "proj_ft_corners": null,
+        "proj_ht_corners": null,
+        "sample_goals": 0,
+        "sample_corners": 0,
+        "goals_delta": null,
+        "corners_delta": null
       },
       "live": null
     },
@@ -2082,14 +2099,14 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.47,
-        "proj_ft_goals": 2.5,
-        "proj_ht_goals": 1.5,
-        "proj_ft_corners": 15.5,
-        "proj_ht_corners": 8.0,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": 0.0,
-        "corners_delta": 6.0
+        "proj_ft_goals": null,
+        "proj_ht_goals": null,
+        "proj_ft_corners": null,
+        "proj_ht_corners": null,
+        "sample_goals": 0,
+        "sample_corners": 0,
+        "goals_delta": null,
+        "corners_delta": null
       },
       "live": null
     },
@@ -2181,14 +2198,14 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.47,
-        "proj_ft_goals": 0.0,
-        "proj_ht_goals": 0.0,
-        "proj_ft_corners": 6.0,
-        "proj_ht_corners": 1.0,
-        "sample_goals": 1,
-        "sample_corners": 1,
-        "goals_delta": -2.5,
-        "corners_delta": -3.5
+        "proj_ft_goals": null,
+        "proj_ht_goals": null,
+        "proj_ft_corners": null,
+        "proj_ht_corners": null,
+        "sample_goals": 0,
+        "sample_corners": 0,
+        "goals_delta": null,
+        "corners_delta": null
       },
       "live": null
     },
@@ -2281,14 +2298,14 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.43,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 5.0,
-        "proj_ht_goals": 1.5,
-        "proj_ft_corners": 13.0,
-        "proj_ht_corners": 9.5,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": 1.5,
-        "corners_delta": 2.5
+        "proj_ft_goals": 6.0,
+        "proj_ht_goals": 0.0,
+        "proj_ft_corners": 8.0,
+        "proj_ht_corners": 7.0,
+        "sample_goals": 1,
+        "sample_corners": 1,
+        "goals_delta": 2.5,
+        "corners_delta": -2.5
       },
       "live": null
     },
@@ -2780,13 +2797,13 @@
         "goals_ht_ft_ratio": 0.43,
         "corners_ht_ft_ratio": 0.43,
         "proj_ft_goals": 2.0,
-        "proj_ht_goals": 1.5,
-        "proj_ft_corners": 8.0,
-        "proj_ht_corners": 2.5,
-        "sample_goals": 2,
-        "sample_corners": 2,
+        "proj_ht_goals": 2.0,
+        "proj_ft_corners": 9.0,
+        "proj_ht_corners": 2.0,
+        "sample_goals": 1,
+        "sample_corners": 1,
         "goals_delta": -1.5,
-        "corners_delta": -2.5
+        "corners_delta": -1.5
       },
       "live": null
     },
@@ -3874,13 +3891,13 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.47,
-        "proj_ft_goals": 4.0,
-        "proj_ht_goals": 2.0,
+        "proj_ft_goals": null,
+        "proj_ht_goals": null,
         "proj_ft_corners": null,
         "proj_ht_corners": null,
-        "sample_goals": 1,
+        "sample_goals": 0,
         "sample_corners": 0,
-        "goals_delta": 1.5,
+        "goals_delta": null,
         "corners_delta": null
       },
       "live": null
