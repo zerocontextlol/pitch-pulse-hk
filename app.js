@@ -179,12 +179,15 @@ function renderMatches(query = "") {
 }
 
 async function loadData(isManual = false) {
-  const refreshBtn = document.getElementById("refreshBtn");
+  const refreshBtns = [
+    document.getElementById("refreshBtn"),
+    document.getElementById("fabRefreshBtn"),
+  ].filter(Boolean);
   const updatedEl = document.getElementById("updatedAt");
-  if (refreshBtn) {
-    refreshBtn.disabled = true;
-    refreshBtn.classList.add("loading");
-  }
+  refreshBtns.forEach((b) => {
+    b.disabled = true;
+    b.classList.add("loading");
+  });
   try {
     const bust = `?t=${Date.now()}`;
     const [latestRes, histRes] = await Promise.all([
@@ -258,10 +261,10 @@ async function loadData(isManual = false) {
     document.getElementById("reportHeadline").textContent = "未能載入 data/latest.json";
     document.getElementById("reportSummary").textContent = String(err);
   } finally {
-    if (refreshBtn) {
-      refreshBtn.disabled = false;
-      refreshBtn.classList.remove("loading");
-    }
+    refreshBtns.forEach((b) => {
+      b.disabled = false;
+      b.classList.remove("loading");
+    });
   }
 }
 
@@ -302,5 +305,6 @@ document.getElementById("expandAllBtn").addEventListener("click", () => {
 });
 
 document.getElementById("refreshBtn").addEventListener("click", () => loadData(true));
+document.getElementById("fabRefreshBtn").addEventListener("click", () => loadData(true));
 
 loadData(false);

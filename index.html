@@ -3,9 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="PitchPulse HK" />
+  <meta name="theme-color" content="#0b1120" />
   <title>PitchPulse HK — 足球賽前數據與大細盤分析</title>
   <meta name="description" content="參考香港賽馬會官方賽事數據，主力分析半/全場入球大細（FHL / HIL）及半/全場角球大細（FCH / CHL）的自動化數據儀表板。" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <header class="topbar">
@@ -130,6 +136,10 @@
     </footer>
   </main>
 
-  <script src="app.js"></script>
+  <button class="fab-refresh" id="fabRefreshBtn" type="button" aria-label="重新整理" title="重新整理最新數據">
+    <span class="refresh-icon">↻</span>
+  </button>
+
+  <script src="app.js?v=2"></script>
 </body>
 </html>
