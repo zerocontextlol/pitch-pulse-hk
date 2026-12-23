@@ -58,5 +58,15 @@
     "avg_hil": 2.83,
     "avg_chl": 10.14,
     "picks_count": 8
+  },
+  {
+    "updated_at_hkt": "2026-12-23 18:45 HKT",
+    "mode": "check",
+    "tempo_outlook": "high-tempo",
+    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.80 球 / 10.25 角）",
+    "total_matches": 40,
+    "avg_hil": 2.8,
+    "avg_chl": 10.25,
+    "picks_count": 8
   }
 ]
