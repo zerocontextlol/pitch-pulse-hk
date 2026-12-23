@@ -17,7 +17,12 @@
           <p class="subtitle">足球賽前數據分析 · 半/全場入球與角球大細</p>
         </div>
       </div>
-      <div class="status-pill" id="updatedAt">載入中...</div>
+      <div class="topbar-actions">
+        <div class="status-pill" id="updatedAt">載入中...</div>
+        <button class="refresh-btn" id="refreshBtn" type="button" title="重新載入最新分析數據">
+          <span class="refresh-icon" id="refreshIcon">↻</span> 重新整理
+        </button>
+      </div>
     </div>
   </header>
 
@@ -87,8 +92,11 @@
     <!-- Full HKJC Fixture Table -->
     <section class="panel">
       <div class="panel-header">
-        <h2>HKJC 即時賽事與大細線一覽</h2>
-        <input type="search" id="searchInput" class="search-input" placeholder="搜尋隊名 / 聯賽 / FB編號..." />
+        <h2>HKJC 即時賽事與大細線一覽（每場附獨立分析）</h2>
+        <div class="table-controls">
+          <button class="expand-btn" id="expandAllBtn" type="button">全部展開分析</button>
+          <input type="search" id="searchInput" class="search-input" placeholder="搜尋隊名 / 聯賽 / FB編號..." />
+        </div>
       </div>
       <div class="table-wrap">
         <table class="data-table">

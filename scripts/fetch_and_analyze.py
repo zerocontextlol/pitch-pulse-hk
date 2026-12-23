@@ -421,7 +421,7 @@ def normalize_match(
             "away_corners": rr.get("awayCorner"),
         }
 
-    return {
+    match = {
         "id": raw.get("id"),
         "front_end_id": fid,
         "kickoff_iso": raw.get("kickOffTime") or "",
@@ -451,6 +451,116 @@ def normalize_match(
             "corners_delta": corners_delta,
         },
         "live": live_info,
+    }
+    match["analysis"] = build_match_analysis(match)
+    return match
+
+
+def build_match_analysis(m: dict[str, Any]) -> dict[str, Any]:
+    """Generate structured per-match analysis covering all 4 core O/U markets."""
+    mk = m.get("markets") or {}
+    mt = m.get("metrics") or {}
+    ctx = m.get("context") or {}
+    had = ctx.get("HAD") or {}
+    hdc = ctx.get("HDC") or {}
+    sigs = m.get("market_signals") or []
+
+    recs: dict[str, dict[str, Any]] = {}
+    for code in CORE_MARKETS:
+        info = mk.get(code)
+        if not info or not info.get("high_odds") or not info.get("low_odds"):
+            continue
+        hp = info.get("high_prob") or 50.0
+        lp = info.get("low_prob") or 50.0
+        skew = abs(hp - lp)
+        direction = "大" if hp >= lp else "細"
+        odds = info["high_odds"] if direction == "大" else info["low_odds"]
+        fair = hp if direction == "大" else lp
+        reasons: list[str] = [f"去水 {fair:.1f}%"]
+        score = skew
+
+        if code == "HIL" and mt.get("goals_delta") is not None and abs(mt["goals_delta"]) >= 0.35:
+            if mt["goals_delta"] > 0:
+                direction, odds, fair = "大", info["high_odds"], hp
+                reasons = [f"近況均 {mt['proj_ft_goals']} 球 > 中位線 {info['line']}"]
+            else:
+                direction, odds, fair = "細", info["low_odds"], lp
+                reasons = [f"近況均 {mt['proj_ft_goals']} 球 < 中位線 {info['line']}"]
+            score += abs(mt["goals_delta"]) * 10
+        elif code == "FHL":
+            ht_g = mt.get("proj_ht_goals")
+            lv = info.get("line_value")
+            if ht_g is not None and lv is not None and abs(ht_g - lv) >= 0.35:
+                if ht_g > lv:
+                    direction, odds, fair = "大", info["high_odds"], hp
+                    reasons = [f"近況半場均 {ht_g} 球 > {info['line']}"]
+                else:
+                    direction, odds, fair = "細", info["low_odds"], lp
+                    reasons = [f"近況半場均 {ht_g} 球 < {info['line']}"]
+                score += abs(ht_g - lv) * 10
+            elif mt.get("goals_ht_ft_ratio") is not None:
+                ratio = mt["goals_ht_ft_ratio"]
+                if ratio >= 0.52:
+                    reasons.append(f"半/全線比 {ratio:.2f} 偏高")
+                    score += 6
+                elif ratio <= 0.41:
+                    reasons.append(f"半/全線比 {ratio:.2f} 偏低")
+                    score += 5
+        elif code == "CHL" and mt.get("corners_delta") is not None and abs(mt["corners_delta"]) >= 0.8:
+            if mt["corners_delta"] > 0:
+                direction, odds, fair = "大", info["high_odds"], hp
+                reasons = [f"近況均 {mt['proj_ft_corners']} 角 > 中位線 {info['line']}"]
+            else:
+                direction, odds, fair = "細", info["low_odds"], lp
+                reasons = [f"近況均 {mt['proj_ft_corners']} 角 < 中位線 {info['line']}"]
+            score += abs(mt["corners_delta"]) * 4
+        elif code == "FCH":
+            ht_c = mt.get("proj_ht_corners")
+            lv = info.get("line_value")
+            if ht_c is not None and lv is not None and abs(ht_c - lv) >= 0.6:
+                if ht_c > lv:
+                    direction, odds, fair = "大", info["high_odds"], hp
+                    reasons = [f"近況半場均 {ht_c} 角 > {info['line']}"]
+                else:
+                    direction, odds, fair = "細", info["low_odds"], lp
+                    reasons = [f"近況半場均 {ht_c} 角 < {info['line']}"]
+                score += abs(ht_c - lv) * 6
+            elif mt.get("corners_ht_ft_ratio") is not None:
+                ratio = mt["corners_ht_ft_ratio"]
+                if ratio >= 0.49:
+                    reasons.append(f"半/全角比 {ratio:.2f} 偏高")
+                    score += 6
+                elif ratio <= 0.42:
+                    reasons.append(f"半/全角比 {ratio:.2f} 偏低")
+                    score += 5
+
+        confidence = "HIGH" if score >= 18 else ("MEDIUM" if score >= 10 else "WATCH")
+        recs[code] = {
+            "market": code,
+            "market_ch": MARKET_LABELS[code],
+            "line": info["line"],
+            "direction": direction,
+            "odds": odds,
+            "fair_prob": fair,
+            "confidence": confidence,
+            "reason": "；".join(reasons),
+        }
+
+    summary_parts: list[str] = []
+    if hdc.get("line"):
+        summary_parts.append(f"讓球線 [{hdc['line']}]")
+    if had.get("home_prob") is not None:
+        summary_parts.append(f"主客和去水機率 {had['home_prob']}% / {had['draw_prob']}% / {had['away_prob']}%")
+    if sigs:
+        summary_parts.append(sigs[0])
+    if mt.get("proj_ft_goals") is not None or mt.get("proj_ft_corners") is not None:
+        g_txt = f"{mt['proj_ft_goals']} 球" if mt.get("proj_ft_goals") is not None else "—"
+        c_txt = f"{mt['proj_ft_corners']} 角" if mt.get("proj_ft_corners") is not None else "—"
+        summary_parts.append(f"近14日均線 {g_txt} / {c_txt}")
+
+    return {
+        "summary": "｜".join(summary_parts) if summary_parts else "已整合四大盤口中位線與去水隱含機率作參考。",
+        "recommendations": recs,
     }
 
 

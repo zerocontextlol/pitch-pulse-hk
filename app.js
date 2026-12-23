@@ -3,18 +3,24 @@ const TEMPO_MAP = {
   balanced: "均衡節奏",
   "low-tempo": "保守節奏 / 偏細",
 };
+const MARKET_ORDER = ["FHL", "HIL", "FCH", "CHL"];
 
 let allPicks = [];
 let allMatches = [];
 let activeFilter = "ALL";
+let expandedIds = new Set();
+let expandAll = false;
 
-function formatMarketCell(m) {
+function formatMarketCell(m, rec) {
   if (!m || !m.line) return '<span class="ou-odds">—</span>';
   const hi = m.high_odds ? m.high_odds.toFixed(2) : "—";
   const lo = m.low_odds ? m.low_odds.toFixed(2) : "—";
+  const tag = rec
+    ? `<span class="ou-rec-tag ${rec.direction === "大" ? "high" : "low"}">${rec.direction}</span>`
+    : "";
   return `
     <div class="ou-cell">
-      <span class="ou-line">[${m.line}]</span>
+      <span class="ou-line">[${m.line}]${tag}</span>
       <span class="ou-odds">大 ${hi} / 細 ${lo}</span>
     </div>
   `;
@@ -77,6 +83,40 @@ function formatContextCell(ctx) {
   `;
 }
 
+function renderAnalysisDrawer(m) {
+  const analysis = m.analysis || {};
+  const recs = analysis.recommendations || {};
+  const cards = MARKET_ORDER.map((code) => {
+    const r = recs[code];
+    if (!r) return "";
+    const dirClass = r.direction === "大" ? "dir-high" : "dir-low";
+    return `
+      <div class="analysis-mini-card">
+        <div class="analysis-mini-head">
+          <span>${r.market_ch} (${code})</span>
+          <span>${r.confidence}</span>
+        </div>
+        <div class="analysis-mini-main ${dirClass}">
+          ${r.direction} [${r.line}] <span style="color:#cbd5e1;font-weight:500;">@ ${r.odds}</span>
+        </div>
+        <div class="analysis-mini-reason">${r.reason}</div>
+      </div>
+    `;
+  }).join("");
+
+  const summary = analysis.summary || "暫無單場摘要。";
+  return `
+    <tr class="analysis-row" data-parent="${m.front_end_id}">
+      <td colspan="7">
+        <div class="analysis-box">
+          <div class="analysis-summary"><strong>單場分析：</strong>${summary}</div>
+          <div class="analysis-grid">${cards || '<span class="match-sub">未有四大項目賠率</span>'}</div>
+        </div>
+      </td>
+    </tr>
+  `;
+}
+
 function renderMatches(query = "") {
   const body = document.getElementById("matchesBody");
   const q = query.trim().toLowerCase();
@@ -103,6 +143,8 @@ function renderMatches(query = "") {
 
   body.innerHTML = rows
     .map((m) => {
+      const isOpen = expandAll || expandedIds.has(m.front_end_id);
+      const recs = m.analysis?.recommendations || {};
       const liveBadge = m.live
         ? `<span class="live-tag">進行中 ${m.live.home_score ?? 0}:${m.live.away_score ?? 0}</span>`
         : "";
@@ -111,18 +153,18 @@ function renderMatches(query = "") {
       const sigHint = m.market_signals?.length
         ? `<div class="match-sub" style="color:#7dd3fc;">${m.market_signals[0]}</div>`
         : "";
-      return `
-        <tr>
+      const mainRow = `
+        <tr class="match-row" data-id="${m.front_end_id}" title="點擊展開 / 收合單場分析">
           <td>
-            <div class="match-title">${m.home_ch} vs ${m.away_ch}${liveBadge}</div>
+            <div class="match-title"><span class="row-caret">${isOpen ? "▼" : "▶"}</span>${m.home_ch} vs ${m.away_ch}${liveBadge}</div>
             <div class="match-sub">${m.front_end_id} · ${m.tournament_ch} · ${m.kickoff_hkt}</div>
             ${sigHint}
           </td>
           <td>${formatContextCell(m.context)}</td>
-          <td>${formatMarketCell(m.markets?.FHL)}</td>
-          <td>${formatMarketCell(m.markets?.HIL)}</td>
-          <td>${formatMarketCell(m.markets?.FCH)}</td>
-          <td>${formatMarketCell(m.markets?.CHL)}</td>
+          <td>${formatMarketCell(m.markets?.FHL, recs.FHL)}</td>
+          <td>${formatMarketCell(m.markets?.HIL, recs.HIL)}</td>
+          <td>${formatMarketCell(m.markets?.FCH, recs.FCH)}</td>
+          <td>${formatMarketCell(m.markets?.CHL, recs.CHL)}</td>
           <td>
             <div class="ou-cell">
               <span class="ou-line">${avgG} / ${avgC}</span>
@@ -131,20 +173,30 @@ function renderMatches(query = "") {
           </td>
         </tr>
       `;
+      return mainRow + (isOpen ? renderAnalysisDrawer(m) : "");
     })
     .join("");
 }
 
-async function init() {
+async function loadData(isManual = false) {
+  const refreshBtn = document.getElementById("refreshBtn");
+  const updatedEl = document.getElementById("updatedAt");
+  if (refreshBtn) {
+    refreshBtn.disabled = true;
+    refreshBtn.classList.add("loading");
+  }
   try {
+    const bust = `?t=${Date.now()}`;
     const [latestRes, histRes] = await Promise.all([
-      fetch("data/latest.json", { cache: "no-store" }),
-      fetch("data/history.json", { cache: "no-store" }),
+      fetch(`data/latest.json${bust}`, { cache: "no-store" }),
+      fetch(`data/history.json${bust}`, { cache: "no-store" }),
     ]);
     const latest = await latestRes.json();
     const history = histRes.ok ? await histRes.json() : [];
 
-    document.getElementById("updatedAt").textContent = `更新：${latest.updated_at_hkt || "—"}`;
+    updatedEl.textContent = isManual
+      ? `已更新：${latest.updated_at_hkt || "—"}`
+      : `更新：${latest.updated_at_hkt || "—"}`;
     const s = latest.summary || {};
     document.getElementById("kpiMatches").textContent = s.total_matches ?? 0;
     document.getElementById("kpiTier1").textContent = `焦點聯賽 ${s.tier1_matches ?? 0} 場`;
@@ -173,17 +225,20 @@ async function init() {
     allPicks = r.picks || [];
     allMatches = latest.matches || [];
     renderPicks();
-    renderMatches();
+    renderMatches(document.getElementById("searchInput").value || "");
 
     const shifts = latest.shifts || [];
+    const shiftsSection = document.getElementById("shiftsSection");
     if (shifts.length) {
-      document.getElementById("shiftsSection").hidden = false;
+      shiftsSection.hidden = false;
       document.getElementById("shiftsList").innerHTML = shifts
         .map(
           (sh) =>
             `<div class="shift-item"><strong>${sh.front_end_id}</strong> ${sh.match} · ${sh.market_ch}：${sh.detail}</div>`
         )
         .join("");
+    } else {
+      shiftsSection.hidden = true;
     }
 
     const histEl = document.getElementById("historyList");
@@ -202,6 +257,11 @@ async function init() {
   } catch (err) {
     document.getElementById("reportHeadline").textContent = "未能載入 data/latest.json";
     document.getElementById("reportSummary").textContent = String(err);
+  } finally {
+    if (refreshBtn) {
+      refreshBtn.disabled = false;
+      refreshBtn.classList.remove("loading");
+    }
   }
 }
 
@@ -218,4 +278,29 @@ document.getElementById("searchInput").addEventListener("input", (e) => {
   renderMatches(e.target.value);
 });
 
-init();
+document.getElementById("matchesBody").addEventListener("click", (e) => {
+  const row = e.target.closest("tr.match-row");
+  if (!row) return;
+  const id = row.dataset.id;
+  if (expandAll) {
+    expandAll = false;
+    document.getElementById("expandAllBtn").textContent = "全部展開分析";
+    expandedIds = new Set(allMatches.map((m) => m.front_end_id).filter((x) => x !== id));
+  } else if (expandedIds.has(id)) {
+    expandedIds.delete(id);
+  } else {
+    expandedIds.add(id);
+  }
+  renderMatches(document.getElementById("searchInput").value || "");
+});
+
+document.getElementById("expandAllBtn").addEventListener("click", () => {
+  expandAll = !expandAll;
+  if (!expandAll) expandedIds.clear();
+  document.getElementById("expandAllBtn").textContent = expandAll ? "全部收合分析" : "全部展開分析";
+  renderMatches(document.getElementById("searchInput").value || "");
+});
+
+document.getElementById("refreshBtn").addEventListener("click", () => loadData(true));
+
+loadData(false);
