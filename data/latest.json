@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T20:08:58.224511+00:00",
-  "updated_at_hkt": "2026-12-25 04:08 HKT",
+  "updated_at_utc": "2026-12-24T20:51:51.048167+00:00",
+  "updated_at_hkt": "2026-12-25 04:51 HKT",
   "mode": "check",
   "summary": {
     "total_matches": 40,
@@ -15,13 +15,13 @@
   "shifts": [],
   "report": {
     "source": "rule_based_quant",
-    "tempo_outlook": "balanced",
-    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.77 球 / 9.89 角）",
-    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.77 球及 9.89 個角球，屬「均衡節奏 / 聚焦個別盤口偏差」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
+    "tempo_outlook": "high-tempo",
+    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.73 球 / 10.08 角）",
+    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.73 球及 10.08 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
     "key_drivers": [
       "今期馬會共有 40 場開售「半/全場入球及角球大細」參考賽事。",
-      "全場入球平均中位線為 2.77 球，全場角球平均中位線為 9.89 個（均衡節奏 / 聚焦個別盤口偏差）。",
-      "偵測到 4 項盤口異動，焦點：彼特捷德FC vs 現代體育 全場入球大細（中位線 1.5 → 2.5）。"
+      "全場入球平均中位線為 2.73 球，全場角球平均中位線為 10.08 個（偏快節奏 / 入球及角球預期較高）。",
+      "已整合 HAD / HDC / HHA 盤口數據交叉比對強弱差距、和局機率及半全場線位比例。"
     ],
     "picks": [
       {
@@ -41,19 +41,19 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB0878",
-        "match": "彼特捷德FC vs 現代體育",
-        "tournament": "埃及超級聯賽",
-        "kickoff_hkt": "12/25 02:00",
+        "front_end_id": "FB0896",
+        "match": "水晶宮 vs 阿仙奴",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "12/28 03:00",
         "market": "HIL",
         "market_ch": "全場入球大細",
         "line": "2.5",
-        "direction": "細",
-        "odds": 1.17,
-        "fair_prob": 78.0,
-        "context_tag": "讓球 [+0.5/+1.0] · 主7.7%/和25.6%/客66.7%",
+        "direction": "大",
+        "odds": 1.54,
+        "fair_prob": 59.9,
+        "context_tag": "讓球 [+1.0/+1.5] · 主14.1%/和19.9%/客66.1%",
         "confidence": "HIGH",
-        "thesis": "去水隱含機率 78.0%；強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總入球 4.5 高於中位線 2.5；強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -89,22 +89,6 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB0896",
-        "match": "水晶宮 vs 阿仙奴",
-        "tournament": "英格蘭超級聯賽",
-        "kickoff_hkt": "12/28 03:00",
-        "market": "HIL",
-        "market_ch": "全場入球大細",
-        "line": "2.5",
-        "direction": "大",
-        "odds": 1.54,
-        "fair_prob": 59.9,
-        "context_tag": "讓球 [+1.0/+1.5] · 主14.1%/和19.9%/客66.1%",
-        "confidence": "HIGH",
-        "thesis": "近況均總入球 4.5 高於中位線 2.5；強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
-      },
-      {
         "front_end_id": "FB1102",
         "match": "愛華頓 vs 新特蘭",
         "tournament": "英格蘭超級聯賽",
@@ -118,6 +102,22 @@
         "context_tag": "讓球 [-0.5/-1.0] · 主52.4%/和26.8%/客20.8%",
         "confidence": "HIGH",
         "thesis": "去水隱含機率 68.1%；半/全入球線比 0.60 偏高，市場預留早段入球空間",
+        "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
+      },
+      {
+        "front_end_id": "FB0914",
+        "match": "FC悉尼 vs FC麥克阿瑟",
+        "tournament": "澳洲職業聯賽",
+        "kickoff_hkt": "12/28 16:00",
+        "market": "HIL",
+        "market_ch": "全場入球大細",
+        "line": "2.5",
+        "direction": "大",
+        "odds": 1.65,
+        "fair_prob": 56.0,
+        "context_tag": "讓球 [-0.5/-1.0] · 主52.2%/和24.5%/客23.2%",
+        "confidence": "HIGH",
+        "thesis": "近況均總入球 5.0 高於中位線 2.5；半/全入球線比 0.60 偏高，早段入球空間大",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
