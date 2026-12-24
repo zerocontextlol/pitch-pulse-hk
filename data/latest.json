@@ -1,51 +1,18 @@
 {
-  "updated_at_utc": "2026-12-24T19:27:54.277367+00:00",
-  "updated_at_hkt": "2026-12-25 03:27 HKT",
+  "updated_at_utc": "2026-12-24T20:08:58.224511+00:00",
+  "updated_at_hkt": "2026-12-25 04:08 HKT",
   "mode": "check",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 11,
-    "live_matches": 2,
-    "shifts_count": 4,
+    "live_matches": 0,
+    "shifts_count": 0,
     "avg_fhl": 1.5,
-    "avg_hil": 2.77,
+    "avg_hil": 2.73,
     "avg_fch": 4.44,
-    "avg_chl": 9.89
+    "avg_chl": 10.08
   },
-  "shifts": [
-    {
-      "front_end_id": "FB0878",
-      "match": "彼特捷德FC vs 現代體育",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 1.5 → 2.5"
-    },
-    {
-      "front_end_id": "FB0878",
-      "match": "彼特捷德FC vs 現代體育",
-      "market": "CHL",
-      "market_ch": "全場角球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 5.5 → 7.5"
-    },
-    {
-      "front_end_id": "FB0877",
-      "match": "基利奧帕達陶瓷 vs 艾阿里",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 3.5 → 4.5"
-    },
-    {
-      "front_end_id": "FB0877",
-      "match": "基利奧帕達陶瓷 vs 艾阿里",
-      "market": "CHL",
-      "market_ch": "全場角球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 6.5 → 7.5"
-    }
-  ],
+  "shifts": [],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "balanced",
@@ -5083,221 +5050,6 @@
       }
     },
     {
-      "id": "50082801",
-      "front_end_id": "FB0878",
-      "kickoff_iso": "2026-12-25T02:00:00.000+08:00",
-      "kickoff_hkt": "12/25 02:00",
-      "status": "SECONDHALF",
-      "tier": 3,
-      "tier_label": "埃及超級聯賽",
-      "tournament_ch": "埃及超級聯賽",
-      "tournament_en": "Egyptian Premier League",
-      "home_ch": "彼特捷德FC",
-      "home_en": "Petrojet FC",
-      "away_ch": "現代體育",
-      "away_en": "Modern Sport FC",
-      "markets": {
-        "HIL": {
-          "line": "2.5",
-          "line_value": 2.5,
-          "high_odds": 4.15,
-          "low_odds": 1.17,
-          "high_prob": 22.0,
-          "low_prob": 78.0,
-          "overround": 9.57,
-          "inplay": true,
-          "alt_lines_count": 6
-        },
-        "CHL": {
-          "line": "7.5",
-          "line_value": 7.5,
-          "high_odds": 2.17,
-          "low_odds": 1.61,
-          "high_prob": 42.6,
-          "low_prob": 57.4,
-          "overround": 8.19,
-          "inplay": true,
-          "alt_lines_count": 8
-        }
-      },
-      "context": {
-        "HAD": {
-          "home_odds": 11.5,
-          "draw_odds": 3.44,
-          "away_odds": 1.32,
-          "home_prob": 7.7,
-          "draw_prob": 25.6,
-          "away_prob": 66.7
-        },
-        "HDC": {
-          "line": "+0.5/+1.0",
-          "line_value": 0.75,
-          "home_odds": 2.17,
-          "away_odds": 1.63
-        },
-        "HHA": {
-          "line": "+2.0",
-          "home_odds": 1.13,
-          "draw_odds": 4.55,
-          "away_odds": 27.0
-        }
-      },
-      "market_signals": [
-        "強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "深盤配低入球線：市場防範小勝零封格局（如 1:0 / 2:0）"
-      ],
-      "metrics": {
-        "goals_ht_ft_ratio": null,
-        "corners_ht_ft_ratio": null,
-        "proj_ft_goals": null,
-        "proj_ht_goals": null,
-        "proj_ft_corners": null,
-        "proj_ht_corners": null,
-        "sample_goals": 0,
-        "sample_corners": 0,
-        "goals_delta": null,
-        "corners_delta": null
-      },
-      "live": {
-        "home_score": 0,
-        "away_score": 1,
-        "corners": 4,
-        "home_corners": 3,
-        "away_corners": 1
-      },
-      "analysis": {
-        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 7.7% / 25.6% / 66.7%｜強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "recommendations": {
-          "HIL": {
-            "market": "HIL",
-            "market_ch": "全場入球大細",
-            "line": "2.5",
-            "direction": "細",
-            "odds": 1.17,
-            "fair_prob": 78.0,
-            "confidence": "HIGH",
-            "reason": "去水 78.0%"
-          },
-          "CHL": {
-            "market": "CHL",
-            "market_ch": "全場角球大細",
-            "line": "7.5",
-            "direction": "細",
-            "odds": 1.61,
-            "fair_prob": 57.4,
-            "confidence": "MEDIUM",
-            "reason": "去水 57.4%"
-          }
-        }
-      }
-    },
-    {
-      "id": "50082800",
-      "front_end_id": "FB0877",
-      "kickoff_iso": "2026-12-25T02:00:00.000+08:00",
-      "kickoff_hkt": "12/25 02:00",
-      "status": "SECONDHALF",
-      "tier": 3,
-      "tier_label": "埃及超級聯賽",
-      "tournament_ch": "埃及超級聯賽",
-      "tournament_en": "Egyptian Premier League",
-      "home_ch": "基利奧帕達陶瓷",
-      "home_en": "Ceramica Cleopatra",
-      "away_ch": "艾阿里",
-      "away_en": "Al Ahly",
-      "markets": {
-        "HIL": {
-          "line": "4.5",
-          "line_value": 4.5,
-          "high_odds": 2.98,
-          "low_odds": 1.33,
-          "high_prob": 30.9,
-          "low_prob": 69.1,
-          "overround": 8.75,
-          "inplay": true,
-          "alt_lines_count": 11
-        },
-        "CHL": {
-          "line": "7.5",
-          "line_value": 7.5,
-          "high_odds": 2.22,
-          "low_odds": 1.58,
-          "high_prob": 41.6,
-          "low_prob": 58.4,
-          "overround": 8.34,
-          "inplay": true,
-          "alt_lines_count": 6
-        }
-      },
-      "context": {
-        "HAD": {
-          "home_odds": 1.74,
-          "draw_odds": 2.74,
-          "away_odds": 4.9,
-          "home_prob": 50.2,
-          "draw_prob": 31.9,
-          "away_prob": 17.8
-        },
-        "HDC": {
-          "line": "-0.5/-1.0",
-          "line_value": -0.75,
-          "home_odds": 2.36,
-          "away_odds": 1.53
-        },
-        "HHA": {
-          "line": "+1.0",
-          "home_odds": 1.08,
-          "draw_odds": 6.7,
-          "away_odds": 15.0
-        }
-      },
-      "market_signals": [],
-      "metrics": {
-        "goals_ht_ft_ratio": null,
-        "corners_ht_ft_ratio": null,
-        "proj_ft_goals": null,
-        "proj_ht_goals": null,
-        "proj_ft_corners": null,
-        "proj_ht_corners": null,
-        "sample_goals": 0,
-        "sample_corners": 0,
-        "goals_delta": null,
-        "corners_delta": null
-      },
-      "live": {
-        "home_score": 2,
-        "away_score": 1,
-        "corners": 4,
-        "home_corners": 1,
-        "away_corners": 3
-      },
-      "analysis": {
-        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 50.2% / 31.9% / 17.8%",
-        "recommendations": {
-          "HIL": {
-            "market": "HIL",
-            "market_ch": "全場入球大細",
-            "line": "4.5",
-            "direction": "細",
-            "odds": 1.33,
-            "fair_prob": 69.1,
-            "confidence": "HIGH",
-            "reason": "去水 69.1%"
-          },
-          "CHL": {
-            "market": "CHL",
-            "market_ch": "全場角球大細",
-            "line": "7.5",
-            "direction": "細",
-            "odds": 1.58,
-            "fair_prob": 58.4,
-            "confidence": "MEDIUM",
-            "reason": "去水 58.4%"
-          }
-        }
-      }
-    },
-    {
       "id": "50082804",
       "front_end_id": "FB1100",
       "kickoff_iso": "2026-12-25T20:50:00.000+08:00",
@@ -5460,11 +5212,11 @@
         "FHL": {
           "line": "1.5",
           "line_value": 1.5,
-          "high_odds": 2.62,
-          "low_odds": 1.42,
-          "high_prob": 35.1,
-          "low_prob": 64.9,
-          "overround": 8.59,
+          "high_odds": 2.55,
+          "low_odds": 1.45,
+          "high_prob": 36.3,
+          "low_prob": 63.8,
+          "overround": 8.18,
           "inplay": true,
           "alt_lines_count": 3
         },
@@ -5548,8 +5300,8 @@
             "market_ch": "半場入球大細",
             "line": "1.5",
             "direction": "大",
-            "odds": 2.62,
-            "fair_prob": 35.1,
+            "odds": 2.55,
+            "fair_prob": 36.3,
             "confidence": "HIGH",
             "reason": "近況半場均 2.0 球 > 1.5"
           },
@@ -5582,6 +5334,296 @@
             "fair_prob": 53.8,
             "confidence": "WATCH",
             "reason": "去水 53.8%"
+          }
+        }
+      }
+    },
+    {
+      "id": "50082486",
+      "front_end_id": "FB0945",
+      "kickoff_iso": "2026-12-26T19:00:00.000+08:00",
+      "kickoff_hkt": "12/26 19:00",
+      "status": "PREEVENT",
+      "tier": 3,
+      "tier_label": "泰國甲組聯賽",
+      "tournament_ch": "泰國甲組聯賽",
+      "tournament_en": "Thai League 1",
+      "home_ch": "武里南聯",
+      "home_en": "Buriram Utd",
+      "away_ch": "曼谷聯",
+      "away_en": "Bangkok Utd",
+      "markets": {
+        "FHL": {
+          "line": "1.5",
+          "line_value": 1.5,
+          "high_odds": 2.58,
+          "low_odds": 1.44,
+          "high_prob": 35.8,
+          "low_prob": 64.2,
+          "overround": 8.2,
+          "inplay": true,
+          "alt_lines_count": 3
+        },
+        "HIL": {
+          "line": "2.5",
+          "line_value": 2.5,
+          "high_odds": 1.64,
+          "low_odds": 2.12,
+          "high_prob": 56.4,
+          "low_prob": 43.6,
+          "overround": 8.15,
+          "inplay": true,
+          "alt_lines_count": 3
+        },
+        "FCH": {
+          "line": "4.5",
+          "line_value": 4.5,
+          "high_odds": 1.83,
+          "low_odds": 1.87,
+          "high_prob": 50.5,
+          "low_prob": 49.5,
+          "overround": 8.12,
+          "inplay": true,
+          "alt_lines_count": 3
+        },
+        "CHL": {
+          "line": "10.5",
+          "line_value": 10.5,
+          "high_odds": 2.15,
+          "low_odds": 1.62,
+          "high_prob": 43.0,
+          "low_prob": 57.0,
+          "overround": 8.24,
+          "inplay": true,
+          "alt_lines_count": 3
+        }
+      },
+      "context": {
+        "HAD": {
+          "home_odds": 1.49,
+          "draw_odds": 3.85,
+          "away_odds": 4.9,
+          "home_prob": 59.1,
+          "draw_prob": 22.9,
+          "away_prob": 18.0
+        },
+        "HDC": {
+          "line": "-0.5/-1.0",
+          "line_value": -0.75,
+          "home_odds": 1.75,
+          "away_odds": 2.03
+        },
+        "HHA": {
+          "line": "-1.0",
+          "home_odds": 2.45,
+          "draw_odds": 3.45,
+          "away_odds": 2.25
+        }
+      },
+      "market_signals": [
+        "半/全入球線比 0.60 偏高，早段入球空間大",
+        "角球預期偏高（CHL 中位線 10.5）"
+      ],
+      "metrics": {
+        "goals_ht_ft_ratio": 0.6,
+        "corners_ht_ft_ratio": 0.43,
+        "proj_ft_goals": 3.0,
+        "proj_ht_goals": 1.0,
+        "proj_ft_corners": 10.25,
+        "proj_ht_corners": 5.25,
+        "sample_goals": 4,
+        "sample_corners": 4,
+        "goals_delta": 0.5,
+        "corners_delta": -0.25
+      },
+      "live": null,
+      "analysis": {
+        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 59.1% / 22.9% / 18.0%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 3.0 球 / 10.25 角",
+        "recommendations": {
+          "FHL": {
+            "market": "FHL",
+            "market_ch": "半場入球大細",
+            "line": "1.5",
+            "direction": "細",
+            "odds": 1.44,
+            "fair_prob": 64.2,
+            "confidence": "HIGH",
+            "reason": "近況半場均 1.0 球 < 1.5"
+          },
+          "HIL": {
+            "market": "HIL",
+            "market_ch": "全場入球大細",
+            "line": "2.5",
+            "direction": "大",
+            "odds": 1.64,
+            "fair_prob": 56.4,
+            "confidence": "MEDIUM",
+            "reason": "近況均 3.0 球 > 中位線 2.5"
+          },
+          "FCH": {
+            "market": "FCH",
+            "market_ch": "半場角球大細",
+            "line": "4.5",
+            "direction": "大",
+            "odds": 1.83,
+            "fair_prob": 50.5,
+            "confidence": "WATCH",
+            "reason": "近況半場均 5.25 角 > 4.5"
+          },
+          "CHL": {
+            "market": "CHL",
+            "market_ch": "全場角球大細",
+            "line": "10.5",
+            "direction": "細",
+            "odds": 1.62,
+            "fair_prob": 57.0,
+            "confidence": "MEDIUM",
+            "reason": "去水 57.0%"
+          }
+        }
+      }
+    },
+    {
+      "id": "50082487",
+      "front_end_id": "FB0946",
+      "kickoff_iso": "2026-12-26T19:30:00.000+08:00",
+      "kickoff_hkt": "12/26 19:30",
+      "status": "PREEVENT",
+      "tier": 3,
+      "tier_label": "泰國甲組聯賽",
+      "tournament_ch": "泰國甲組聯賽",
+      "tournament_en": "Thai League 1",
+      "home_ch": "巴蜀",
+      "home_en": "Prachuap",
+      "away_ch": "大城聯",
+      "away_en": "Ayutthaya Utd",
+      "markets": {
+        "FHL": {
+          "line": "1.5",
+          "line_value": 1.5,
+          "high_odds": 2.68,
+          "low_odds": 1.4,
+          "high_prob": 34.3,
+          "low_prob": 65.7,
+          "overround": 8.74,
+          "inplay": true,
+          "alt_lines_count": 3
+        },
+        "HIL": {
+          "line": "2.5",
+          "line_value": 2.5,
+          "high_odds": 1.72,
+          "low_odds": 2.0,
+          "high_prob": 53.8,
+          "low_prob": 46.2,
+          "overround": 8.14,
+          "inplay": true,
+          "alt_lines_count": 3
+        },
+        "FCH": {
+          "line": "4.5",
+          "line_value": 4.5,
+          "high_odds": 1.85,
+          "low_odds": 1.85,
+          "high_prob": 50.0,
+          "low_prob": 50.0,
+          "overround": 8.11,
+          "inplay": true,
+          "alt_lines_count": 3
+        },
+        "CHL": {
+          "line": "10.5",
+          "line_value": 10.5,
+          "high_odds": 2.19,
+          "low_odds": 1.6,
+          "high_prob": 42.2,
+          "low_prob": 57.8,
+          "overround": 8.16,
+          "inplay": true,
+          "alt_lines_count": 3
+        }
+      },
+      "context": {
+        "HAD": {
+          "home_odds": 1.56,
+          "draw_odds": 3.65,
+          "away_odds": 4.6,
+          "home_prob": 56.6,
+          "draw_prob": 24.2,
+          "away_prob": 19.2
+        },
+        "HDC": {
+          "line": "-0.5/-1.0",
+          "line_value": -0.75,
+          "home_odds": 1.84,
+          "away_odds": 1.92
+        },
+        "HHA": {
+          "line": "-1.0",
+          "home_odds": 2.66,
+          "draw_odds": 3.45,
+          "away_odds": 2.1
+        }
+      },
+      "market_signals": [
+        "半/全入球線比 0.60 偏高，早段入球空間大",
+        "角球預期偏高（CHL 中位線 10.5）"
+      ],
+      "metrics": {
+        "goals_ht_ft_ratio": 0.6,
+        "corners_ht_ft_ratio": 0.43,
+        "proj_ft_goals": 2.5,
+        "proj_ht_goals": 1.25,
+        "proj_ft_corners": 11.0,
+        "proj_ht_corners": 5.25,
+        "sample_goals": 3,
+        "sample_corners": 3,
+        "goals_delta": 0.0,
+        "corners_delta": 0.5
+      },
+      "live": null,
+      "analysis": {
+        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 56.6% / 24.2% / 19.2%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 2.5 球 / 11.0 角",
+        "recommendations": {
+          "FHL": {
+            "market": "FHL",
+            "market_ch": "半場入球大細",
+            "line": "1.5",
+            "direction": "細",
+            "odds": 1.4,
+            "fair_prob": 65.7,
+            "confidence": "HIGH",
+            "reason": "去水 65.7%；半/全線比 0.60 偏高"
+          },
+          "HIL": {
+            "market": "HIL",
+            "market_ch": "全場入球大細",
+            "line": "2.5",
+            "direction": "大",
+            "odds": 1.72,
+            "fair_prob": 53.8,
+            "confidence": "WATCH",
+            "reason": "去水 53.8%"
+          },
+          "FCH": {
+            "market": "FCH",
+            "market_ch": "半場角球大細",
+            "line": "4.5",
+            "direction": "大",
+            "odds": 1.85,
+            "fair_prob": 50.0,
+            "confidence": "WATCH",
+            "reason": "近況半場均 5.25 角 > 4.5"
+          },
+          "CHL": {
+            "market": "CHL",
+            "market_ch": "全場角球大細",
+            "line": "10.5",
+            "direction": "細",
+            "odds": 1.6,
+            "fair_prob": 57.8,
+            "confidence": "MEDIUM",
+            "reason": "去水 57.8%"
           }
         }
       }
