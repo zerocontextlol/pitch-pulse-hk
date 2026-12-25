@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T05:52:50.082784+00:00",
-  "updated_at_hkt": "2026-12-25 13:52 HKT",
+  "updated_at_utc": "2026-12-25T07:00:50.116398+00:00",
+  "updated_at_hkt": "2026-12-25 15:00 HKT",
   "mode": "hourly",
   "summary": {
     "total_matches": 40,
@@ -5212,24 +5212,24 @@
         "FHL": {
           "line": "1.5",
           "line_value": 1.5,
-          "high_odds": 2.4,
-          "low_odds": 1.5,
-          "high_prob": 38.5,
-          "low_prob": 61.5,
-          "overround": 8.33,
+          "high_odds": 2.33,
+          "low_odds": 1.53,
+          "high_prob": 39.6,
+          "low_prob": 60.4,
+          "overround": 8.28,
           "inplay": true,
           "alt_lines_count": 3
         },
         "HIL": {
           "line": "2.5",
           "line_value": 2.5,
-          "high_odds": 1.68,
-          "low_odds": 2.05,
-          "high_prob": 55.0,
-          "low_prob": 45.0,
-          "overround": 8.3,
+          "high_odds": 1.65,
+          "low_odds": 2.1,
+          "high_prob": 56.0,
+          "low_prob": 44.0,
+          "overround": 8.23,
           "inplay": true,
-          "alt_lines_count": 3
+          "alt_lines_count": 4
         },
         "FCH": {
           "line": "4.5",
@@ -5300,8 +5300,8 @@
             "market_ch": "半場入球大細",
             "line": "1.5",
             "direction": "大",
-            "odds": 2.4,
-            "fair_prob": 38.5,
+            "odds": 2.33,
+            "fair_prob": 39.6,
             "confidence": "HIGH",
             "reason": "近況半場均 2.0 球 > 1.5"
           },
@@ -5310,8 +5310,8 @@
             "market_ch": "全場入球大細",
             "line": "2.5",
             "direction": "大",
-            "odds": 1.68,
-            "fair_prob": 55.0,
+            "odds": 1.65,
+            "fair_prob": 56.0,
             "confidence": "HIGH",
             "reason": "近況均 4.0 球 > 中位線 2.5"
           },
