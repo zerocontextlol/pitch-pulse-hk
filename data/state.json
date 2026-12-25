@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-25T10:39:27.600996+00:00",
+  "last_checked_at": "2026-12-25T11:23:17.542268+00:00",
   "last_report_at": "2026-12-25T10:39:27.600996+00:00",
   "lines": {
     "FB0909": {
@@ -884,14 +884,14 @@
       "FHL": {
         "line": "1.5",
         "line_value": 1.5,
-        "high_odds": 2.29,
-        "low_odds": 1.55
+        "high_odds": 2.25,
+        "low_odds": 1.57
       },
       "HIL": {
         "line": "2.5",
         "line_value": 2.5,
-        "high_odds": 1.6,
-        "low_odds": 2.19
+        "high_odds": 1.57,
+        "low_odds": 2.25
       },
       "FCH": {
         "line": "4.5",
