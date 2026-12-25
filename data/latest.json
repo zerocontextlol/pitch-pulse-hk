@@ -1,27 +1,18 @@
 {
-  "updated_at_utc": "2026-12-25T04:54:45.438531+00:00",
-  "updated_at_hkt": "2026-12-25 12:54 HKT",
+  "updated_at_utc": "2026-12-25T05:52:50.082784+00:00",
+  "updated_at_hkt": "2026-12-25 13:52 HKT",
   "mode": "hourly",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 11,
     "live_matches": 0,
-    "shifts_count": 1,
+    "shifts_count": 0,
     "avg_fhl": 1.5,
     "avg_hil": 2.73,
     "avg_fch": 4.44,
     "avg_chl": 10.08
   },
-  "shifts": [
-    {
-      "front_end_id": "FB0907",
-      "match": "沙比阿爾阿里 vs 阿爾華達",
-      "market": "FHL",
-      "market_ch": "半場入球大細",
-      "type": "ODDS_MOVE",
-      "detail": "大 2.55 → 2.40"
-    }
-  ],
+  "shifts": [],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
@@ -30,7 +21,7 @@
     "key_drivers": [
       "今期馬會共有 40 場開售「半/全場入球及角球大細」參考賽事。",
       "全場入球平均中位線為 2.73 球，全場角球平均中位線為 10.08 個（偏快節奏 / 入球及角球預期較高）。",
-      "偵測到 1 項盤口異動，焦點：沙比阿爾阿里 vs 阿爾華達 半場入球大細（大 2.55 → 2.40）。"
+      "已整合 HAD / HDC / HHA 盤口數據交叉比對強弱差距、和局機率及半全場線位比例。"
     ],
     "picks": [
       {
@@ -809,24 +800,24 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 4.3,
-          "draw_odds": 3.9,
-          "away_odds": 1.56,
-          "home_prob": 20.6,
-          "draw_prob": 22.7,
-          "away_prob": 56.7
+          "home_odds": 4.4,
+          "draw_odds": 3.95,
+          "away_odds": 1.54,
+          "home_prob": 20.1,
+          "draw_prob": 22.4,
+          "away_prob": 57.5
         },
         "HDC": {
           "line": "+0.5/+1.0",
           "line_value": 0.75,
-          "home_odds": 1.95,
-          "away_odds": 1.82
+          "home_odds": 1.97,
+          "away_odds": 1.8
         },
         "HHA": {
           "line": "+1.0",
-          "home_odds": 2.1,
-          "draw_odds": 3.65,
-          "away_odds": 2.57
+          "home_odds": 2.15,
+          "draw_odds": 3.6,
+          "away_odds": 2.52
         }
       },
       "market_signals": [],
@@ -844,7 +835,7 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 20.6% / 22.7% / 56.7%｜近14日均線 4.0 球 / 13.0 角",
+        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 20.1% / 22.4% / 57.5%｜近14日均線 4.0 球 / 13.0 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
