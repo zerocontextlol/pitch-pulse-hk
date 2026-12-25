@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T00:17:13.868074+00:00",
-  "updated_at_hkt": "2026-12-25 08:17 HKT",
-  "mode": "check",
+  "updated_at_utc": "2026-12-25T00:57:24.786305+00:00",
+  "updated_at_hkt": "2026-12-25 08:57 HKT",
+  "mode": "hourly",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 11,
