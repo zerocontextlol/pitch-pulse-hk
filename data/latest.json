@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25T07:00:50.116398+00:00",
-  "updated_at_hkt": "2026-12-25 15:00 HKT",
-  "mode": "hourly",
+  "updated_at_utc": "2026-12-25T07:56:07.244273+00:00",
+  "updated_at_hkt": "2026-12-25 15:56 HKT",
+  "mode": "daily",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 11,
@@ -2523,11 +2523,11 @@
         "CHL": {
           "line": "10.5",
           "line_value": 10.5,
-          "high_odds": 2.17,
-          "low_odds": 1.61,
-          "high_prob": 42.6,
-          "low_prob": 57.4,
-          "overround": 8.19,
+          "high_odds": 2.12,
+          "low_odds": 1.64,
+          "high_prob": 43.6,
+          "low_prob": 56.4,
+          "overround": 8.15,
           "inplay": false,
           "alt_lines_count": 3
         }
@@ -2609,10 +2609,10 @@
             "market_ch": "全場角球大細",
             "line": "10.5",
             "direction": "細",
-            "odds": 1.61,
-            "fair_prob": 57.4,
+            "odds": 1.64,
+            "fair_prob": 56.4,
             "confidence": "MEDIUM",
-            "reason": "去水 57.4%"
+            "reason": "去水 56.4%"
           }
         }
       }
