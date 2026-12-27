@@ -1,31 +1,31 @@
 {
-  "last_checked_at": "2026-12-27T18:59:36.117542+00:00",
-  "last_report_at": "2026-12-27T18:59:36.117542+00:00",
+  "last_checked_at": "2026-12-27T19:38:25.944268+00:00",
+  "last_report_at": "2026-12-27T19:38:25.944268+00:00",
   "lines": {
     "FB0896": {
       "FHL": {
-        "line": "1.5",
-        "line_value": 1.5,
-        "high_odds": 2.17,
-        "low_odds": 1.61
+        "line": "0.5/1.0",
+        "line_value": 0.75,
+        "high_odds": 4.15,
+        "low_odds": 1.17
       },
       "HIL": {
-        "line": "2.5",
-        "line_value": 2.5,
-        "high_odds": 1.54,
-        "low_odds": 2.3
+        "line": "1.5",
+        "line_value": 1.5,
+        "high_odds": 1.52,
+        "low_odds": 2.35
       },
       "FCH": {
-        "line": "4.5",
-        "line_value": 4.5,
-        "high_odds": 1.78,
-        "low_odds": 1.92
+        "line": "3.5",
+        "line_value": 3.5,
+        "high_odds": 3.55,
+        "low_odds": 1.24
       },
       "CHL": {
-        "line": "9.5",
-        "line_value": 9.5,
-        "high_odds": 1.71,
-        "low_odds": 2.01
+        "line": "7.5",
+        "line_value": 7.5,
+        "high_odds": 1.64,
+        "low_odds": 2.12
       }
     },
     "FB0998": {
@@ -418,46 +418,32 @@
         "low_odds": 1.65
       }
     },
-    "FB0969": {
-      "HIL": {
-        "line": "2.5",
-        "line_value": 2.5,
-        "high_odds": 3.55,
-        "low_odds": 1.24
-      },
-      "CHL": {
-        "line": "4.5",
-        "line_value": 4.5,
-        "high_odds": 1.87,
-        "low_odds": 1.83
-      }
-    },
     "FB0973": {
       "HIL": {
         "line": "2.5",
         "line_value": 2.5,
-        "high_odds": 2.38,
-        "low_odds": 1.51
+        "high_odds": 5.6,
+        "low_odds": 1.09
       },
       "CHL": {
-        "line": "12.5",
-        "line_value": 12.5,
-        "high_odds": 1.63,
-        "low_odds": 2.13
+        "line": "9.5",
+        "line_value": 9.5,
+        "high_odds": 1.55,
+        "low_odds": 2.29
       }
     },
     "FB0967": {
       "HIL": {
-        "line": "1.5",
-        "line_value": 1.5,
-        "high_odds": 1.95,
-        "low_odds": 1.75
+        "line": "2.5",
+        "line_value": 2.5,
+        "high_odds": 3.45,
+        "low_odds": 1.25
       },
       "CHL": {
-        "line": "10.5",
-        "line_value": 10.5,
-        "high_odds": 1.9,
-        "low_odds": 1.8
+        "line": "11.5",
+        "line_value": 11.5,
+        "high_odds": 1.62,
+        "low_odds": 2.15
       }
     },
     "FB0974": {
@@ -836,6 +822,20 @@
         "line_value": 2.5,
         "high_odds": 2.12,
         "low_odds": 1.64
+      }
+    },
+    "FB1010": {
+      "FHL": {
+        "line": "1.5",
+        "line_value": 1.5,
+        "high_odds": 2.75,
+        "low_odds": 1.38
+      },
+      "HIL": {
+        "line": "2.5",
+        "line_value": 2.5,
+        "high_odds": 1.91,
+        "low_odds": 1.79
       }
     }
   }
