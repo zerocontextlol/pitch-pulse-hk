@@ -1,27 +1,18 @@
 {
-  "updated_at_utc": "2026-12-28T17:19:23.686877+00:00",
-  "updated_at_hkt": "2026-12-29 01:19 HKT",
-  "mode": "daily",
+  "updated_at_utc": "2026-12-28T17:29:14.195441+00:00",
+  "updated_at_hkt": "2026-12-29 01:29 HKT",
+  "mode": "check",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 10,
     "live_matches": 0,
-    "shifts_count": 1,
+    "shifts_count": 0,
     "avg_fhl": 1.5,
     "avg_hil": 2.65,
     "avg_fch": 4.47,
     "avg_chl": 10.05
   },
-  "shifts": [
-    {
-      "front_end_id": "FB0958",
-      "match": "波圖 vs 國民隊",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "ODDS_MOVE",
-      "detail": "細 1.87 → 1.75"
-    }
-  ],
+  "shifts": [],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
@@ -4438,24 +4429,24 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 1.29,
-          "draw_odds": 4.2,
-          "away_odds": 8.25,
-          "home_prob": 68.3,
-          "draw_prob": 21.0,
-          "away_prob": 10.7
+          "home_odds": 1.31,
+          "draw_odds": 4.1,
+          "away_odds": 7.75,
+          "home_prob": 67.2,
+          "draw_prob": 21.5,
+          "away_prob": 11.4
         },
         "HDC": {
           "line": "-1.0/-1.5",
           "line_value": -1.25,
-          "home_odds": 1.9,
-          "away_odds": 1.86
+          "home_odds": 1.96,
+          "away_odds": 1.81
         },
         "HHA": {
           "line": "-1.0",
-          "home_odds": 2.07,
-          "draw_odds": 3.25,
-          "away_odds": 2.85
+          "home_odds": 2.15,
+          "draw_odds": 3.2,
+          "away_odds": 2.75
         }
       },
       "market_signals": [
@@ -4477,7 +4468,7 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [-1.0/-1.5]｜主客和去水機率 68.3% / 21.0% / 10.7%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 3.0 球 / 6.5 角",
+        "summary": "讓球線 [-1.0/-1.5]｜主客和去水機率 67.2% / 21.5% / 11.4%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 3.0 球 / 6.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
