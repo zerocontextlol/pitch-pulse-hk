@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-29T17:16:35.826587+00:00",
-  "updated_at_hkt": "2026-12-30 01:16 HKT",
-  "mode": "check",
+  "updated_at_utc": "2026-12-29T17:18:41.293316+00:00",
+  "updated_at_hkt": "2026-12-30 01:18 HKT",
+  "mode": "daily",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 10,
     "live_matches": 1,
-    "shifts_count": 3,
+    "shifts_count": 2,
     "avg_fhl": 1.5,
     "avg_hil": 2.7,
     "avg_fch": 4.4,
-    "avg_chl": 10.23
+    "avg_chl": 10.27
   },
   "shifts": [
     {
@@ -19,7 +19,7 @@
       "market": "HIL",
       "market_ch": "全場入球大細",
       "type": "ODDS_MOVE",
-      "detail": "大 2.02 → 3.45"
+      "detail": "大 3.45 → 3.80"
     },
     {
       "front_end_id": "FB0988",
@@ -27,26 +27,18 @@
       "market": "CHL",
       "market_ch": "全場角球大細",
       "type": "LINE_MOVE",
-      "detail": "中位線 12.5 → 15.5"
-    },
-    {
-      "front_end_id": "FB1004",
-      "match": "AFC 溫布頓 vs 盧頓",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 2.5 → 3.5"
+      "detail": "中位線 15.5 → 16.5"
     }
   ],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
-    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.70 球 / 10.23 角）",
-    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.70 球及 10.23 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
+    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.70 球 / 10.27 角）",
+    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.70 球及 10.27 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
     "key_drivers": [
       "今期馬會共有 40 場開售「半/全場入球及角球大細」參考賽事。",
-      "全場入球平均中位線為 2.70 球，全場角球平均中位線為 10.23 個（偏快節奏 / 入球及角球預期較高）。",
-      "偵測到 3 項盤口異動，焦點：艾阿恩 vs 阿吉曼會 全場入球大細（大 2.02 → 3.45）。"
+      "全場入球平均中位線為 2.70 球，全場角球平均中位線為 10.27 個（偏快節奏 / 入球及角球預期較高）。",
+      "偵測到 2 項盤口異動，焦點：艾阿恩 vs 阿吉曼會 全場入球大細（大 3.45 → 3.80）。"
     ],
     "picks": [
       {
@@ -4077,51 +4069,51 @@
         "HIL": {
           "line": "3.5",
           "line_value": 3.5,
-          "high_odds": 3.45,
-          "low_odds": 1.25,
-          "high_prob": 26.6,
-          "low_prob": 73.4,
-          "overround": 8.99,
+          "high_odds": 3.8,
+          "low_odds": 1.21,
+          "high_prob": 24.2,
+          "low_prob": 75.8,
+          "overround": 8.96,
           "inplay": true,
           "alt_lines_count": 9
         },
         "CHL": {
-          "line": "15.5",
-          "line_value": 15.5,
-          "high_odds": 1.76,
-          "low_odds": 1.94,
-          "high_prob": 52.4,
-          "low_prob": 47.6,
-          "overround": 8.36,
+          "line": "16.5",
+          "line_value": 16.5,
+          "high_odds": 1.8,
+          "low_odds": 1.9,
+          "high_prob": 51.4,
+          "low_prob": 48.6,
+          "overround": 8.19,
           "inplay": true,
           "alt_lines_count": 10
         }
       },
       "context": {
         "HAD": {
-          "home_odds": 1.005,
+          "home_odds": 1.001,
           "draw_odds": 12.0,
-          "away_odds": 50.0,
-          "home_prob": 90.6,
+          "away_odds": 60.0,
+          "home_prob": 90.9,
           "draw_prob": 7.6,
-          "away_prob": 1.8
+          "away_prob": 1.5
         },
         "HDC": {
           "line": "-2.0",
           "line_value": -2.0,
-          "home_odds": 1.67,
-          "away_odds": 2.1
+          "home_odds": 1.64,
+          "away_odds": 2.15
         },
         "HHA": {
-          "line": "-1.0",
-          "home_odds": 1.2,
-          "draw_odds": 4.7,
-          "away_odds": 10.5
+          "line": "-3.0",
+          "home_odds": 11.5,
+          "draw_odds": 3.5,
+          "away_odds": 1.3
         }
       },
       "market_signals": [
         "強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "角球預期偏高（CHL 中位線 15.5）"
+        "角球預期偏高（CHL 中位線 16.5）"
       ],
       "metrics": {
         "goals_ht_ft_ratio": null,
@@ -4133,37 +4125,37 @@
         "sample_goals": 2,
         "sample_corners": 2,
         "goals_delta": 0.0,
-        "corners_delta": -2.5
+        "corners_delta": -3.5
       },
       "live": {
         "home_score": 2,
         "away_score": 0,
-        "corners": 13,
-        "home_corners": 3,
+        "corners": 14,
+        "home_corners": 4,
         "away_corners": 10
       },
       "analysis": {
-        "summary": "讓球線 [-2.0]｜主客和去水機率 90.6% / 7.6% / 1.8%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 3.5 球 / 13.0 角",
+        "summary": "讓球線 [-2.0]｜主客和去水機率 90.9% / 7.6% / 1.5%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 3.5 球 / 13.0 角",
         "recommendations": {
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
             "line": "3.5",
             "direction": "細",
-            "odds": 1.25,
-            "fair_prob": 73.4,
+            "odds": 1.21,
+            "fair_prob": 75.8,
             "confidence": "HIGH",
-            "reason": "去水 73.4%"
+            "reason": "去水 75.8%"
           },
           "CHL": {
             "market": "CHL",
             "market_ch": "全場角球大細",
-            "line": "15.5",
+            "line": "16.5",
             "direction": "細",
-            "odds": 1.94,
-            "fair_prob": 47.6,
+            "odds": 1.9,
+            "fair_prob": 48.6,
             "confidence": "MEDIUM",
-            "reason": "近況均 13.0 角 < 中位線 15.5"
+            "reason": "近況均 13.0 角 < 中位線 16.5"
           }
         }
       }
