@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29T00:29:18.335035+00:00",
-  "updated_at_hkt": "2026-12-29 08:29 HKT",
-  "mode": "check",
+  "updated_at_utc": "2026-12-29T01:43:31.752041+00:00",
+  "updated_at_hkt": "2026-12-29 09:43 HKT",
+  "mode": "hourly",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 10,
@@ -510,24 +510,24 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 4.7,
-          "draw_odds": 3.9,
-          "away_odds": 1.52,
-          "home_prob": 18.9,
-          "draw_prob": 22.8,
-          "away_prob": 58.4
+          "home_odds": 4.9,
+          "draw_odds": 3.95,
+          "away_odds": 1.49,
+          "home_prob": 18.1,
+          "draw_prob": 22.4,
+          "away_prob": 59.5
         },
         "HDC": {
           "line": "+0.5/+1.0",
           "line_value": 0.75,
-          "home_odds": 2.02,
-          "away_odds": 1.76
+          "home_odds": 2.06,
+          "away_odds": 1.73
         },
         "HHA": {
           "line": "+1.0",
-          "home_odds": 2.16,
-          "draw_odds": 3.5,
-          "away_odds": 2.56
+          "home_odds": 2.25,
+          "draw_odds": 3.45,
+          "away_odds": 2.47
         }
       },
       "market_signals": [
@@ -548,7 +548,7 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 18.9% / 22.8% / 58.4%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 2.5 球 / 12.5 角",
+        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 18.1% / 22.4% / 59.5%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 2.5 球 / 12.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -1670,24 +1670,24 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 2.08,
+          "home_odds": 2.1,
           "draw_odds": 3.4,
-          "away_odds": 2.8,
-          "home_prob": 42.5,
+          "away_odds": 2.76,
+          "home_prob": 42.0,
           "draw_prob": 26.0,
-          "away_prob": 31.5
+          "away_prob": 32.0
         },
         "HDC": {
           "line": "0.0/-0.5",
           "line_value": -0.25,
-          "home_odds": 1.91,
-          "away_odds": 1.85
+          "home_odds": 1.95,
+          "away_odds": 1.82
         },
         "HHA": {
           "line": "-1.0",
-          "home_odds": 3.9,
+          "home_odds": 3.95,
           "draw_odds": 3.9,
-          "away_odds": 1.59
+          "away_odds": 1.58
         }
       },
       "market_signals": [
@@ -1708,7 +1708,7 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 42.5% / 26.0% / 31.5%｜半/全入球線比 0.60 偏高，早段入球空間大",
+        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 42.0% / 26.0% / 32.0%｜半/全入球線比 0.60 偏高，早段入球空間大",
         "recommendations": {
           "FHL": {
             "market": "FHL",
