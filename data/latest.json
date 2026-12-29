@@ -1,132 +1,76 @@
 {
-  "updated_at_utc": "2026-12-29T21:23:39.777491+00:00",
-  "updated_at_hkt": "2026-12-30 05:23 HKT",
+  "updated_at_utc": "2026-12-29T22:05:39.155457+00:00",
+  "updated_at_hkt": "2026-12-30 06:05 HKT",
   "mode": "check",
   "summary": {
-    "total_matches": 36,
-    "tier1_matches": 8,
-    "live_matches": 4,
-    "shifts_count": 9,
-    "avg_fhl": 1.54,
-    "avg_hil": 2.81,
+    "total_matches": 33,
+    "tier1_matches": 7,
+    "live_matches": 1,
+    "shifts_count": 2,
+    "avg_fhl": 1.5,
+    "avg_hil": 2.8,
     "avg_fch": 4.42,
-    "avg_chl": 9.78
+    "avg_chl": 9.85
   },
   "shifts": [
     {
-      "front_end_id": "FB0996",
-      "match": "愛華頓 vs 曼城",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 2.5 → 1.5"
-    },
-    {
-      "front_end_id": "FB0996",
-      "match": "愛華頓 vs 曼城",
-      "market": "CHL",
-      "market_ch": "全場角球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 8.5 → 10.5"
-    },
-    {
-      "front_end_id": "FB1028",
-      "match": "米杜士堡 vs 保頓",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 3.5 → 5.5/6.0"
-    },
-    {
-      "front_end_id": "FB1028",
-      "match": "米杜士堡 vs 保頓",
-      "market": "CHL",
-      "market_ch": "全場角球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 11.5 → 10.5"
-    },
-    {
-      "front_end_id": "FB1034",
-      "match": "修咸頓 vs 韋斯咸",
-      "market": "HIL",
-      "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 2.5 → 1.5"
-    },
-    {
-      "front_end_id": "FB1034",
-      "match": "修咸頓 vs 韋斯咸",
-      "market": "CHL",
-      "market_ch": "全場角球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 8.5 → 5.5"
-    },
-    {
-      "front_end_id": "FB0980",
-      "match": "賓菲加 vs 士砵亭",
-      "market": "FHL",
-      "market_ch": "半場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 1.5 → 2.5/3.0"
-    },
-    {
       "front_end_id": "FB0980",
       "match": "賓菲加 vs 士砵亭",
       "market": "HIL",
       "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 3.5 → 4.5"
-    },
-    {
-      "front_end_id": "FB0980",
-      "match": "賓菲加 vs 士砵亭",
-      "market": "FCH",
-      "market_ch": "半場角球大細",
       "type": "ODDS_MOVE",
-      "detail": "大 1.87 → 2.01"
+      "detail": "大 2.33 → 2.07"
+    },
+    {
+      "front_end_id": "FB0980",
+      "match": "賓菲加 vs 士砵亭",
+      "market": "CHL",
+      "market_ch": "全場角球大細",
+      "type": "LINE_MOVE",
+      "detail": "中位線 9.5 → 8.5"
     }
   ],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "balanced",
-    "headline": "PitchPulse HK 期次焦點：36 場馬會數據掃描（均線 2.81 球 / 9.78 角）",
-    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 36 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.81 球及 9.78 個角球，屬「均衡節奏 / 聚焦個別盤口偏差」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
+    "headline": "PitchPulse HK 期次焦點：33 場馬會數據掃描（均線 2.80 球 / 9.85 角）",
+    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 33 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.80 球及 9.85 個角球，屬「均衡節奏 / 聚焦個別盤口偏差」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
     "key_drivers": [
-      "今期馬會共有 36 場開售「半/全場入球及角球大細」參考賽事。",
-      "全場入球平均中位線為 2.81 球，全場角球平均中位線為 9.78 個（均衡節奏 / 聚焦個別盤口偏差）。",
-      "偵測到 9 項盤口異動，焦點：愛華頓 vs 曼城 全場入球大細（中位線 2.5 → 1.5）。"
+      "今期馬會共有 33 場開售「半/全場入球及角球大細」參考賽事。",
+      "全場入球平均中位線為 2.80 球，全場角球平均中位線為 9.85 個（均衡節奏 / 聚焦個別盤口偏差）。",
+      "偵測到 2 項盤口異動，焦點：賓菲加 vs 士砵亭 全場入球大細（大 2.33 → 2.07）。"
     ],
     "picks": [
       {
-        "front_end_id": "FB0980",
-        "match": "賓菲加 vs 士砵亭",
-        "tournament": "葡萄牙超級聯賽",
-        "kickoff_hkt": "12/30 04:45",
+        "front_end_id": "FB1055",
+        "match": "扎馬雷克 vs 埃及石油",
+        "tournament": "盃賽",
+        "kickoff_hkt": "12/31 21:00",
         "market": "FHL",
         "market_ch": "半場入球大細",
-        "line": "2.5/3.0",
+        "line": "1.5",
         "direction": "細",
-        "odds": 1.28,
-        "fair_prob": 71.7,
-        "context_tag": "讓球 [-0.5/-1.0] · 主49.9%/和28.5%/客21.6%",
+        "odds": 1.26,
+        "fair_prob": 73.0,
+        "context_tag": "讓球 [0.0/-0.5] · 主46.7%/和30.7%/客22.6%",
         "confidence": "HIGH",
-        "thesis": "去水隱含機率 71.7%；半/全入球線比 0.61 偏高，市場預留早段入球空間",
+        "thesis": "去水隱含機率 73.0%；半/全入球線比 0.60 偏高，市場預留早段入球空間",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1028",
-        "match": "米杜士堡 vs 保頓",
-        "tournament": "英格蘭冠軍聯賽",
-        "kickoff_hkt": "12/30 03:45",
+        "front_end_id": "FB1024",
+        "match": "伊蒂哈德 vs 艾塔亞文",
+        "tournament": "沙特職業聯賽",
+        "kickoff_hkt": "01/01 01:00",
         "market": "HIL",
         "market_ch": "全場入球大細",
-        "line": "5.5/6.0",
-        "direction": "細",
-        "odds": 1.34,
-        "fair_prob": 68.5,
-        "context_tag": "主85.7%/和13.2%/客1.1%",
+        "line": "2.5",
+        "direction": "大",
+        "odds": 1.6,
+        "fair_prob": 57.8,
+        "context_tag": "讓球 [-1.0] · 主62.5%/和21.5%/客16.0%",
         "confidence": "HIGH",
-        "thesis": "近況均總入球 2.0 低於中位線 5.5/6.0；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總入球 8.0 高於中位線 2.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -162,51 +106,51 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1024",
-        "match": "伊蒂哈德 vs 艾塔亞文",
-        "tournament": "沙特職業聯賽",
-        "kickoff_hkt": "01/01 01:00",
+        "front_end_id": "FB1037",
+        "match": "葉士域治 vs 車路士",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "12/31 04:15",
         "market": "HIL",
         "market_ch": "全場入球大細",
-        "line": "2.5",
-        "direction": "大",
-        "odds": 1.6,
-        "fair_prob": 57.8,
-        "context_tag": "讓球 [-1.0] · 主62.5%/和21.5%/客16.0%",
+        "line": "3.5",
+        "direction": "細",
+        "odds": 1.53,
+        "fair_prob": 60.4,
+        "context_tag": "讓球 [+1.0] · 主19.1%/和22.2%/客58.7%",
         "confidence": "HIGH",
-        "thesis": "近況均總入球 8.0 高於中位線 2.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總入球 1.5 低於中位線 3.5；角球預期偏高（CHL 中位線 10.5）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1055",
-        "match": "扎馬雷克 vs 埃及石油",
+        "front_end_id": "FB1054",
+        "match": "金字塔FC vs 埃及國家銀行",
         "tournament": "盃賽",
         "kickoff_hkt": "12/31 21:00",
         "market": "FHL",
         "market_ch": "半場入球大細",
         "line": "1.5",
         "direction": "細",
-        "odds": 1.26,
-        "fair_prob": 73.0,
-        "context_tag": "讓球 [0.0/-0.5] · 主46.7%/和30.7%/客22.6%",
+        "odds": 1.33,
+        "fair_prob": 69.1,
+        "context_tag": "讓球 [-1.0] · 主64.9%/和22.9%/客12.2%",
         "confidence": "HIGH",
-        "thesis": "去水隱含機率 73.0%；半/全入球線比 0.60 偏高，市場預留早段入球空間",
+        "thesis": "去水隱含機率 69.1%；半/全入球線比 0.60 偏高，市場預留早段入球空間",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1016",
-        "match": "清萊聯 vs 泰港",
-        "tournament": "泰國甲組聯賽",
-        "kickoff_hkt": "12/30 19:00",
+        "front_end_id": "FB1041",
+        "match": "富咸 vs 阿仙奴",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "12/31 03:30",
         "market": "CHL",
         "market_ch": "全場角球大細",
         "line": "10.5",
         "direction": "大",
-        "odds": 2.22,
-        "fair_prob": 41.6,
-        "context_tag": "讓球 [0.0/+0.5] · 主28.0%/和26.3%/客45.7%",
+        "odds": 2.25,
+        "fair_prob": 41.1,
+        "context_tag": "讓球 [+1.0/+1.5] · 主14.3%/和21.1%/客64.6%",
         "confidence": "HIGH",
-        "thesis": "近況均總角球 15.0 高於中位線 10.5；半/全入球線比 0.60 偏高，早段入球空間大",
+        "thesis": "近況均總角球 12.5 高於中位線 10.5；強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -232,115 +176,6 @@
     "risk_watch": "以上內容僅供足球數據與統計分析參考，不構成任何財務或投注建議；請自行衡量風險。"
   },
   "matches": [
-    {
-      "id": "50082812",
-      "front_end_id": "FB0996",
-      "kickoff_iso": "2026-12-30T04:15:00.000+08:00",
-      "kickoff_hkt": "12/30 04:15",
-      "status": "SECONDHALF",
-      "tier": 1,
-      "tier_label": "英格蘭超級聯賽",
-      "tournament_ch": "英格蘭超級聯賽",
-      "tournament_en": "English Premier League",
-      "home_ch": "愛華頓",
-      "home_en": "Everton",
-      "away_ch": "曼城",
-      "away_en": "Manchester City",
-      "markets": {
-        "HIL": {
-          "line": "1.5",
-          "line_value": 1.5,
-          "high_odds": 1.89,
-          "low_odds": 1.81,
-          "high_prob": 48.9,
-          "low_prob": 51.1,
-          "overround": 8.16,
-          "inplay": true,
-          "alt_lines_count": 8
-        },
-        "CHL": {
-          "line": "10.5",
-          "line_value": 10.5,
-          "high_odds": 1.98,
-          "low_odds": 1.73,
-          "high_prob": 46.6,
-          "low_prob": 53.4,
-          "overround": 8.31,
-          "inplay": true,
-          "alt_lines_count": 8
-        }
-      },
-      "context": {
-        "HAD": {
-          "home_odds": 4.9,
-          "draw_odds": 2.63,
-          "away_odds": 1.84,
-          "home_prob": 18.1,
-          "draw_prob": 33.7,
-          "away_prob": 48.2
-        },
-        "HDC": {
-          "line": "0.0/+0.5",
-          "line_value": 0.25,
-          "home_odds": 2.2,
-          "away_odds": 1.61
-        },
-        "HHA": {
-          "line": "+1.0",
-          "home_odds": 1.77,
-          "draw_odds": 3.02,
-          "away_odds": 4.1
-        }
-      },
-      "market_signals": [
-        "均勢膠著局（和局去水機率 33.7%），留意上半場試探（FHL 偏細）",
-        "角球預期偏高（CHL 中位線 10.5）"
-      ],
-      "metrics": {
-        "goals_ht_ft_ratio": null,
-        "corners_ht_ft_ratio": null,
-        "proj_ft_goals": 2.5,
-        "proj_ht_goals": 2.0,
-        "proj_ft_corners": 12.5,
-        "proj_ht_corners": 4.5,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": 1.0,
-        "corners_delta": 2.0
-      },
-      "live": {
-        "home_score": 0,
-        "away_score": 0,
-        "corners": 5,
-        "home_corners": 4,
-        "away_corners": 1
-      },
-      "analysis": {
-        "summary": "讓球線 [0.0/+0.5]｜主客和去水機率 18.1% / 33.7% / 48.2%｜均勢膠著局（和局去水機率 33.7%），留意上半場試探（FHL 偏細）｜近14日均線 2.5 球 / 12.5 角",
-        "recommendations": {
-          "HIL": {
-            "market": "HIL",
-            "market_ch": "全場入球大細",
-            "line": "1.5",
-            "direction": "大",
-            "odds": 1.89,
-            "fair_prob": 48.9,
-            "confidence": "MEDIUM",
-            "reason": "近況均 2.5 球 > 中位線 1.5"
-          },
-          "CHL": {
-            "market": "CHL",
-            "market_ch": "全場角球大細",
-            "line": "10.5",
-            "direction": "大",
-            "odds": 1.98,
-            "fair_prob": 46.6,
-            "confidence": "MEDIUM",
-            "reason": "近況均 12.5 角 > 中位線 10.5"
-          }
-        }
-      }
-    },
     {
       "id": "50082859",
       "front_end_id": "FB1039",
@@ -432,18 +267,18 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 2.75,
-        "proj_ht_goals": 1.25,
-        "proj_ft_corners": 12.25,
-        "proj_ht_corners": 4.5,
-        "sample_goals": 3,
-        "sample_corners": 3,
-        "goals_delta": 0.25,
-        "corners_delta": 1.75
+        "proj_ft_goals": 2.0,
+        "proj_ht_goals": 0.5,
+        "proj_ft_corners": 12.0,
+        "proj_ht_corners": 5.0,
+        "sample_goals": 2,
+        "sample_corners": 2,
+        "goals_delta": -0.5,
+        "corners_delta": 1.5
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [-1.0]｜主客和去水機率 62.0% / 21.9% / 16.1%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 2.75 球 / 12.25 角",
+        "summary": "讓球線 [-1.0]｜主客和去水機率 62.0% / 21.9% / 16.1%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 2.0 球 / 12.0 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -453,17 +288,17 @@
             "odds": 1.52,
             "fair_prob": 60.7,
             "confidence": "HIGH",
-            "reason": "去水 60.7%；半/全線比 0.60 偏高"
+            "reason": "近況半場均 0.5 球 < 1.5"
           },
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
             "line": "2.5",
-            "direction": "大",
-            "odds": 1.62,
-            "fair_prob": 57.0,
-            "confidence": "MEDIUM",
-            "reason": "去水 57.0%"
+            "direction": "細",
+            "odds": 2.15,
+            "fair_prob": 43.0,
+            "confidence": "HIGH",
+            "reason": "近況均 2.0 球 < 中位線 2.5"
           },
           "FCH": {
             "market": "FCH",
@@ -483,7 +318,7 @@
             "odds": 2.13,
             "fair_prob": 43.4,
             "confidence": "HIGH",
-            "reason": "近況均 12.25 角 > 中位線 10.5"
+            "reason": "近況均 12.0 角 > 中位線 10.5"
           }
         }
       }
@@ -866,18 +701,18 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 3.75,
-        "proj_ht_goals": 1.25,
+        "proj_ft_goals": 3.0,
+        "proj_ht_goals": 0.5,
         "proj_ft_corners": 12.5,
-        "proj_ht_corners": 6.25,
-        "sample_goals": 3,
-        "sample_corners": 3,
-        "goals_delta": 1.25,
+        "proj_ht_corners": 6.5,
+        "sample_goals": 2,
+        "sample_corners": 2,
+        "goals_delta": 0.5,
         "corners_delta": 2.0
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [+1.0/+1.5]｜主客和去水機率 14.3% / 21.1% / 64.6%｜強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 3.75 球 / 12.5 角",
+        "summary": "讓球線 [+1.0/+1.5]｜主客和去水機率 14.3% / 21.1% / 64.6%｜強弱壓迫局（客隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 3.0 球 / 12.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -887,7 +722,7 @@
             "odds": 1.5,
             "fair_prob": 61.5,
             "confidence": "HIGH",
-            "reason": "去水 61.5%；半/全線比 0.60 偏高"
+            "reason": "近況半場均 0.5 球 < 1.5"
           },
           "HIL": {
             "market": "HIL",
@@ -896,8 +731,8 @@
             "direction": "大",
             "odds": 1.65,
             "fair_prob": 56.0,
-            "confidence": "HIGH",
-            "reason": "近況均 3.75 球 > 中位線 2.5"
+            "confidence": "MEDIUM",
+            "reason": "近況均 3.0 球 > 中位線 2.5"
           },
           "FCH": {
             "market": "FCH",
@@ -907,7 +742,7 @@
             "odds": 1.86,
             "fair_prob": 49.7,
             "confidence": "MEDIUM",
-            "reason": "近況半場均 6.25 角 > 4.5"
+            "reason": "近況半場均 6.5 角 > 4.5"
           },
           "CHL": {
             "market": "CHL",
@@ -1357,222 +1192,11 @@
       }
     },
     {
-      "id": "50082993",
-      "front_end_id": "FB1028",
-      "kickoff_iso": "2026-12-30T03:45:00.000+08:00",
-      "kickoff_hkt": "12/30 03:45",
-      "status": "SECONDHALF",
-      "tier": 2,
-      "tier_label": "英格蘭冠軍聯賽",
-      "tournament_ch": "英格蘭冠軍聯賽",
-      "tournament_en": "English Championship",
-      "home_ch": "米杜士堡",
-      "home_en": "Middlesbrough",
-      "away_ch": "保頓",
-      "away_en": "Bolton",
-      "markets": {
-        "HIL": {
-          "line": "5.5/6.0",
-          "line_value": 5.75,
-          "high_odds": 2.92,
-          "low_odds": 1.34,
-          "high_prob": 31.5,
-          "low_prob": 68.5,
-          "overround": 8.87,
-          "inplay": true,
-          "alt_lines_count": 13
-        },
-        "CHL": {
-          "line": "10.5",
-          "line_value": 10.5,
-          "high_odds": 2.08,
-          "low_odds": 1.66,
-          "high_prob": 44.4,
-          "low_prob": 55.6,
-          "overround": 8.32,
-          "inplay": true,
-          "alt_lines_count": 9
-        }
-      },
-      "context": {
-        "HAD": {
-          "home_odds": 1.05,
-          "draw_odds": 6.8,
-          "away_odds": 80.0,
-          "home_prob": 85.7,
-          "draw_prob": 13.2,
-          "away_prob": 1.1
-        },
-        "HHA": {
-          "line": "-2.0",
-          "home_odds": 15.5,
-          "draw_odds": 3.38,
-          "away_odds": 1.28
-        }
-      },
-      "market_signals": [
-        "強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "角球預期偏高（CHL 中位線 10.5）"
-      ],
-      "metrics": {
-        "goals_ht_ft_ratio": null,
-        "corners_ht_ft_ratio": null,
-        "proj_ft_goals": 2.0,
-        "proj_ht_goals": 0.5,
-        "proj_ft_corners": 8.0,
-        "proj_ht_corners": 4.0,
-        "sample_goals": 2,
-        "sample_corners": 2,
-        "goals_delta": -3.75,
-        "corners_delta": -2.5
-      },
-      "live": {
-        "home_score": 3,
-        "away_score": 2,
-        "corners": 9,
-        "home_corners": 4,
-        "away_corners": 5
-      },
-      "analysis": {
-        "summary": "主客和去水機率 85.7% / 13.2% / 1.1%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 2.0 球 / 8.0 角",
-        "recommendations": {
-          "HIL": {
-            "market": "HIL",
-            "market_ch": "全場入球大細",
-            "line": "5.5/6.0",
-            "direction": "細",
-            "odds": 1.34,
-            "fair_prob": 68.5,
-            "confidence": "HIGH",
-            "reason": "近況均 2.0 球 < 中位線 5.5/6.0"
-          },
-          "CHL": {
-            "market": "CHL",
-            "market_ch": "全場角球大細",
-            "line": "10.5",
-            "direction": "細",
-            "odds": 1.66,
-            "fair_prob": 55.6,
-            "confidence": "HIGH",
-            "reason": "近況均 8.0 角 < 中位線 10.5"
-          }
-        }
-      }
-    },
-    {
-      "id": "50083009",
-      "front_end_id": "FB1034",
-      "kickoff_iso": "2026-12-30T04:15:00.000+08:00",
-      "kickoff_hkt": "12/30 04:15",
-      "status": "SECONDHALF",
-      "tier": 2,
-      "tier_label": "英格蘭冠軍聯賽",
-      "tournament_ch": "英格蘭冠軍聯賽",
-      "tournament_en": "English Championship",
-      "home_ch": "修咸頓",
-      "home_en": "Southampton",
-      "away_ch": "韋斯咸",
-      "away_en": "West Ham",
-      "markets": {
-        "HIL": {
-          "line": "1.5",
-          "line_value": 1.5,
-          "high_odds": 2.43,
-          "low_odds": 1.49,
-          "high_prob": 38.0,
-          "low_prob": 62.0,
-          "overround": 8.27,
-          "inplay": true,
-          "alt_lines_count": 8
-        },
-        "CHL": {
-          "line": "5.5",
-          "line_value": 5.5,
-          "high_odds": 1.77,
-          "low_odds": 1.93,
-          "high_prob": 52.2,
-          "low_prob": 47.8,
-          "overround": 8.31,
-          "inplay": true,
-          "alt_lines_count": 10
-        }
-      },
-      "context": {
-        "HAD": {
-          "home_odds": 3.18,
-          "draw_odds": 2.15,
-          "away_odds": 2.83,
-          "home_prob": 27.8,
-          "draw_prob": 41.1,
-          "away_prob": 31.2
-        },
-        "HDC": {
-          "line": "0.0",
-          "line_value": 0.0,
-          "home_odds": 1.96,
-          "away_odds": 1.77
-        },
-        "HHA": {
-          "line": "+1.0",
-          "home_odds": 1.32,
-          "draw_odds": 3.8,
-          "away_odds": 8.25
-        }
-      },
-      "market_signals": [
-        "均勢膠著局（和局去水機率 41.1%），留意上半場試探（FHL 偏細）"
-      ],
-      "metrics": {
-        "goals_ht_ft_ratio": null,
-        "corners_ht_ft_ratio": null,
-        "proj_ft_goals": 2.5,
-        "proj_ht_goals": 2.0,
-        "proj_ft_corners": 11.0,
-        "proj_ht_corners": 4.0,
-        "sample_goals": 2,
-        "sample_corners": 1,
-        "goals_delta": 1.0,
-        "corners_delta": 5.5
-      },
-      "live": {
-        "home_score": 0,
-        "away_score": 0,
-        "corners": 1,
-        "home_corners": 1,
-        "away_corners": 0
-      },
-      "analysis": {
-        "summary": "讓球線 [0.0]｜主客和去水機率 27.8% / 41.1% / 31.2%｜均勢膠著局（和局去水機率 41.1%），留意上半場試探（FHL 偏細）｜近14日均線 2.5 球 / 11.0 角",
-        "recommendations": {
-          "HIL": {
-            "market": "HIL",
-            "market_ch": "全場入球大細",
-            "line": "1.5",
-            "direction": "大",
-            "odds": 2.43,
-            "fair_prob": 38.0,
-            "confidence": "HIGH",
-            "reason": "近況均 2.5 球 > 中位線 1.5"
-          },
-          "CHL": {
-            "market": "CHL",
-            "market_ch": "全場角球大細",
-            "line": "5.5",
-            "direction": "大",
-            "odds": 1.77,
-            "fair_prob": 52.2,
-            "confidence": "HIGH",
-            "reason": "近況均 11.0 角 > 中位線 5.5"
-          }
-        }
-      }
-    },
-    {
       "id": "50082795",
       "front_end_id": "FB0980",
       "kickoff_iso": "2026-12-30T04:45:00.000+08:00",
       "kickoff_hkt": "12/30 04:45",
-      "status": "FIRSTHALF",
+      "status": "SECONDHALF",
       "tier": 2,
       "tier_label": "葡萄牙超級聯賽",
       "tournament_ch": "葡萄牙超級聯賽",
@@ -1582,79 +1206,57 @@
       "away_ch": "士砵亭",
       "away_en": "Sporting",
       "markets": {
-        "FHL": {
-          "line": "2.5/3.0",
-          "line_value": 2.75,
-          "high_odds": 3.25,
-          "low_odds": 1.28,
-          "high_prob": 28.3,
-          "low_prob": 71.7,
-          "overround": 8.89,
-          "inplay": true,
-          "alt_lines_count": 8
-        },
         "HIL": {
           "line": "4.5",
           "line_value": 4.5,
-          "high_odds": 2.33,
-          "low_odds": 1.53,
-          "high_prob": 39.6,
-          "low_prob": 60.4,
-          "overround": 8.28,
+          "high_odds": 2.07,
+          "low_odds": 1.67,
+          "high_prob": 44.7,
+          "low_prob": 55.3,
+          "overround": 8.19,
           "inplay": true,
-          "alt_lines_count": 8
-        },
-        "FCH": {
-          "line": "4.5",
-          "line_value": 4.5,
-          "high_odds": 2.01,
-          "low_odds": 1.71,
-          "high_prob": 46.0,
-          "low_prob": 54.0,
-          "overround": 8.23,
-          "inplay": true,
-          "alt_lines_count": 4
+          "alt_lines_count": 11
         },
         "CHL": {
-          "line": "9.5",
-          "line_value": 9.5,
-          "high_odds": 1.77,
-          "low_odds": 1.93,
-          "high_prob": 52.2,
-          "low_prob": 47.8,
-          "overround": 8.31,
+          "line": "8.5",
+          "line_value": 8.5,
+          "high_odds": 1.68,
+          "low_odds": 2.05,
+          "high_prob": 55.0,
+          "low_prob": 45.0,
+          "overround": 8.3,
           "inplay": true,
-          "alt_lines_count": 5
+          "alt_lines_count": 6
         }
       },
       "context": {
         "HAD": {
-          "home_odds": 1.77,
-          "draw_odds": 3.1,
-          "away_odds": 4.1,
-          "home_prob": 49.9,
-          "draw_prob": 28.5,
-          "away_prob": 21.6
+          "home_odds": 1.2,
+          "draw_odds": 4.55,
+          "away_odds": 13.0,
+          "home_prob": 73.7,
+          "draw_prob": 19.4,
+          "away_prob": 6.8
         },
         "HDC": {
-          "line": "-0.5/-1.0",
-          "line_value": -0.75,
-          "home_odds": 2.15,
-          "away_odds": 1.64
+          "line": "-1.0/-1.5",
+          "line_value": -1.25,
+          "home_odds": 1.99,
+          "away_odds": 1.75
         },
         "HHA": {
-          "line": "-1.0",
-          "home_odds": 3.3,
-          "draw_odds": 3.32,
-          "away_odds": 1.86
+          "line": "-2.0",
+          "home_odds": 6.0,
+          "draw_odds": 3.38,
+          "away_odds": 1.47
         }
       },
       "market_signals": [
-        "半/全入球線比 0.61 偏高，早段入球空間大"
+        "強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）"
       ],
       "metrics": {
-        "goals_ht_ft_ratio": 0.61,
-        "corners_ht_ft_ratio": 0.47,
+        "goals_ht_ft_ratio": null,
+        "corners_ht_ft_ratio": null,
         "proj_ft_goals": 5.5,
         "proj_ht_goals": 2.0,
         "proj_ft_corners": 9.5,
@@ -1662,57 +1264,37 @@
         "sample_goals": 2,
         "sample_corners": 2,
         "goals_delta": 1.0,
-        "corners_delta": 0.0
+        "corners_delta": 1.0
       },
       "live": {
-        "home_score": 1,
+        "home_score": 2,
         "away_score": 1,
-        "corners": 3,
-        "home_corners": 3,
-        "away_corners": 0
+        "corners": 5,
+        "home_corners": 4,
+        "away_corners": 1
       },
       "analysis": {
-        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 49.9% / 28.5% / 21.6%｜半/全入球線比 0.61 偏高，早段入球空間大｜近14日均線 5.5 球 / 9.5 角",
+        "summary": "讓球線 [-1.0/-1.5]｜主客和去水機率 73.7% / 19.4% / 6.8%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 5.5 球 / 9.5 角",
         "recommendations": {
-          "FHL": {
-            "market": "FHL",
-            "market_ch": "半場入球大細",
-            "line": "2.5/3.0",
-            "direction": "細",
-            "odds": 1.28,
-            "fair_prob": 71.7,
-            "confidence": "HIGH",
-            "reason": "近況半場均 2.0 球 < 2.5/3.0"
-          },
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
             "line": "4.5",
             "direction": "大",
-            "odds": 2.33,
-            "fair_prob": 39.6,
+            "odds": 2.07,
+            "fair_prob": 44.7,
             "confidence": "HIGH",
             "reason": "近況均 5.5 球 > 中位線 4.5"
-          },
-          "FCH": {
-            "market": "FCH",
-            "market_ch": "半場角球大細",
-            "line": "4.5",
-            "direction": "大",
-            "odds": 2.01,
-            "fair_prob": 46.0,
-            "confidence": "MEDIUM",
-            "reason": "近況半場均 6.0 角 > 4.5"
           },
           "CHL": {
             "market": "CHL",
             "market_ch": "全場角球大細",
-            "line": "9.5",
+            "line": "8.5",
             "direction": "大",
-            "odds": 1.77,
-            "fair_prob": 52.2,
-            "confidence": "WATCH",
-            "reason": "去水 52.2%"
+            "odds": 1.68,
+            "fair_prob": 55.0,
+            "confidence": "MEDIUM",
+            "reason": "近況均 9.5 角 > 中位線 8.5"
           }
         }
       }
@@ -2384,18 +1966,18 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 3.5,
-        "proj_ht_goals": 1.5,
-        "proj_ft_corners": 11.25,
-        "proj_ht_corners": 8.0,
-        "sample_goals": 3,
-        "sample_corners": 3,
-        "goals_delta": 1.0,
-        "corners_delta": 0.75
+        "proj_ft_goals": 3.0,
+        "proj_ht_goals": 1.0,
+        "proj_ft_corners": 11.5,
+        "proj_ht_corners": 9.5,
+        "sample_goals": 2,
+        "sample_corners": 2,
+        "goals_delta": 0.5,
+        "corners_delta": 1.0
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 20.7% / 24.2% / 55.1%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 3.5 球 / 11.25 角",
+        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 20.7% / 24.2% / 55.1%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 3.0 球 / 11.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -2405,7 +1987,7 @@
             "odds": 1.48,
             "fair_prob": 62.3,
             "confidence": "HIGH",
-            "reason": "去水 62.3%；半/全線比 0.60 偏高"
+            "reason": "近況半場均 1.0 球 < 1.5"
           },
           "HIL": {
             "market": "HIL",
@@ -2414,8 +1996,8 @@
             "direction": "大",
             "odds": 1.65,
             "fair_prob": 56.0,
-            "confidence": "HIGH",
-            "reason": "近況均 3.5 球 > 中位線 2.5"
+            "confidence": "MEDIUM",
+            "reason": "近況均 3.0 球 > 中位線 2.5"
           },
           "FCH": {
             "market": "FCH",
@@ -2425,17 +2007,17 @@
             "odds": 1.89,
             "fair_prob": 48.9,
             "confidence": "HIGH",
-            "reason": "近況半場均 8.0 角 > 4.5"
+            "reason": "近況半場均 9.5 角 > 4.5"
           },
           "CHL": {
             "market": "CHL",
             "market_ch": "全場角球大細",
             "line": "10.5",
-            "direction": "細",
-            "odds": 1.65,
-            "fair_prob": 56.0,
+            "direction": "大",
+            "odds": 2.1,
+            "fair_prob": 44.0,
             "confidence": "MEDIUM",
-            "reason": "去水 56.0%"
+            "reason": "近況均 11.5 角 > 中位線 10.5"
           }
         }
       }
@@ -2781,16 +2363,16 @@
         "corners_ht_ft_ratio": 0.43,
         "proj_ft_goals": 1.0,
         "proj_ht_goals": 0.0,
-        "proj_ft_corners": 15.0,
-        "proj_ht_corners": 8.0,
-        "sample_goals": 3,
-        "sample_corners": 3,
+        "proj_ft_corners": 13.5,
+        "proj_ht_corners": 7.0,
+        "sample_goals": 2,
+        "sample_corners": 2,
         "goals_delta": -1.5,
-        "corners_delta": 4.5
+        "corners_delta": 3.0
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [0.0/+0.5]｜主客和去水機率 28.0% / 26.3% / 45.7%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 1.0 球 / 15.0 角",
+        "summary": "讓球線 [0.0/+0.5]｜主客和去水機率 28.0% / 26.3% / 45.7%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 1.0 球 / 13.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -2819,8 +2401,8 @@
             "direction": "大",
             "odds": 1.86,
             "fair_prob": 49.7,
-            "confidence": "HIGH",
-            "reason": "近況半場均 8.0 角 > 4.5"
+            "confidence": "MEDIUM",
+            "reason": "近況半場均 7.0 角 > 4.5"
           },
           "CHL": {
             "market": "CHL",
@@ -2830,7 +2412,7 @@
             "odds": 2.22,
             "fair_prob": 41.6,
             "confidence": "HIGH",
-            "reason": "近況均 15.0 角 > 中位線 10.5"
+            "reason": "近況均 13.5 角 > 中位線 10.5"
           }
         }
       }
@@ -3166,22 +2748,22 @@
         "FCH": {
           "line": "4.5",
           "line_value": 4.5,
-          "high_odds": 1.95,
-          "low_odds": 1.75,
-          "high_prob": 47.3,
-          "low_prob": 52.7,
-          "overround": 8.42,
+          "high_odds": 1.89,
+          "low_odds": 1.81,
+          "high_prob": 48.9,
+          "low_prob": 51.1,
+          "overround": 8.16,
           "inplay": false,
           "alt_lines_count": 3
         },
         "CHL": {
           "line": "9.5",
           "line_value": 9.5,
-          "high_odds": 1.91,
-          "low_odds": 1.79,
-          "high_prob": 48.4,
-          "low_prob": 51.6,
-          "overround": 8.22,
+          "high_odds": 1.84,
+          "low_odds": 1.86,
+          "high_prob": 50.3,
+          "low_prob": 49.7,
+          "overround": 8.11,
           "inplay": false,
           "alt_lines_count": 3
         }
@@ -3252,20 +2834,20 @@
             "market_ch": "半場角球大細",
             "line": "4.5",
             "direction": "細",
-            "odds": 1.75,
-            "fair_prob": 52.7,
+            "odds": 1.81,
+            "fair_prob": 51.1,
             "confidence": "WATCH",
-            "reason": "去水 52.7%"
+            "reason": "去水 51.1%"
           },
           "CHL": {
             "market": "CHL",
             "market_ch": "全場角球大細",
             "line": "9.5",
-            "direction": "細",
-            "odds": 1.79,
-            "fair_prob": 51.6,
+            "direction": "大",
+            "odds": 1.84,
+            "fair_prob": 50.3,
             "confidence": "WATCH",
-            "reason": "去水 51.6%"
+            "reason": "去水 50.3%"
           }
         }
       }
@@ -4085,18 +3667,18 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.41,
-        "proj_ft_goals": 1.5,
-        "proj_ht_goals": 0.75,
+        "proj_ft_goals": 1.0,
+        "proj_ht_goals": 1.0,
         "proj_ft_corners": 9.25,
         "proj_ht_corners": 4.75,
-        "sample_goals": 4,
-        "sample_corners": 4,
-        "goals_delta": -1.0,
+        "sample_goals": 3,
+        "sample_corners": 3,
+        "goals_delta": -1.5,
         "corners_delta": 0.75
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 46.7% / 30.7% / 22.6%｜均勢膠著局（和局去水機率 30.7%），留意上半場試探（FHL 偏細）｜近14日均線 1.5 球 / 9.25 角",
+        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 46.7% / 30.7% / 22.6%｜均勢膠著局（和局去水機率 30.7%），留意上半場試探（FHL 偏細）｜近14日均線 1.0 球 / 9.25 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -4106,7 +3688,7 @@
             "odds": 1.26,
             "fair_prob": 73.0,
             "confidence": "HIGH",
-            "reason": "近況半場均 0.75 球 < 1.5"
+            "reason": "近況半場均 1.0 球 < 1.5"
           },
           "HIL": {
             "market": "HIL",
@@ -4116,7 +3698,7 @@
             "odds": 1.5,
             "fair_prob": 61.5,
             "confidence": "HIGH",
-            "reason": "近況均 1.5 球 < 中位線 2.5"
+            "reason": "近況均 1.0 球 < 中位線 2.5"
           },
           "FCH": {
             "market": "FCH",
@@ -4374,38 +3956,38 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.6,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 2.0,
-        "proj_ht_goals": 2.0,
-        "proj_ft_corners": 9.0,
-        "proj_ht_corners": 2.0,
-        "sample_goals": 1,
-        "sample_corners": 1,
-        "goals_delta": -0.5,
-        "corners_delta": -1.5
+        "proj_ft_goals": null,
+        "proj_ht_goals": null,
+        "proj_ft_corners": null,
+        "proj_ht_corners": null,
+        "sample_goals": 0,
+        "sample_corners": 0,
+        "goals_delta": null,
+        "corners_delta": null
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 47.5% / 24.5% / 28.0%｜半/全入球線比 0.60 偏高，早段入球空間大｜近14日均線 2.0 球 / 9.0 角",
+        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 47.5% / 24.5% / 28.0%｜半/全入球線比 0.60 偏高，早段入球空間大",
         "recommendations": {
           "FHL": {
             "market": "FHL",
             "market_ch": "半場入球大細",
             "line": "1.5",
-            "direction": "大",
-            "odds": 2.19,
-            "fair_prob": 42.2,
+            "direction": "細",
+            "odds": 1.6,
+            "fair_prob": 57.8,
             "confidence": "HIGH",
-            "reason": "近況半場均 2.0 球 > 1.5"
+            "reason": "去水 57.8%；半/全線比 0.60 偏高"
           },
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
             "line": "2.5",
-            "direction": "細",
-            "odds": 2.35,
-            "fair_prob": 39.3,
+            "direction": "大",
+            "odds": 1.52,
+            "fair_prob": 60.7,
             "confidence": "HIGH",
-            "reason": "近況均 2.0 球 < 中位線 2.5"
+            "reason": "去水 60.7%"
           },
           "FCH": {
             "market": "FCH",
@@ -4414,8 +3996,8 @@
             "direction": "細",
             "odds": 1.77,
             "fair_prob": 52.2,
-            "confidence": "HIGH",
-            "reason": "近況半場均 2.0 角 < 4.5"
+            "confidence": "WATCH",
+            "reason": "去水 52.2%"
           },
           "CHL": {
             "market": "CHL",
@@ -4424,8 +4006,8 @@
             "direction": "細",
             "odds": 1.58,
             "fair_prob": 58.4,
-            "confidence": "HIGH",
-            "reason": "近況均 9.0 角 < 中位線 10.5"
+            "confidence": "MEDIUM",
+            "reason": "去水 58.4%"
           }
         }
       }
@@ -4954,18 +4536,18 @@
       "metrics": {
         "goals_ht_ft_ratio": 0.43,
         "corners_ht_ft_ratio": 0.43,
-        "proj_ft_goals": 3.0,
-        "proj_ht_goals": 1.33,
-        "proj_ft_corners": 10.0,
-        "proj_ht_corners": 3.33,
-        "sample_goals": 3,
-        "sample_corners": 3,
-        "goals_delta": -0.5,
-        "corners_delta": -0.5
+        "proj_ft_goals": 3.5,
+        "proj_ht_goals": 1.0,
+        "proj_ft_corners": 10.5,
+        "proj_ht_corners": 4.0,
+        "sample_goals": 2,
+        "sample_corners": 2,
+        "goals_delta": 0.0,
+        "corners_delta": 0.0
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 27.6% / 22.6% / 49.8%｜角球預期偏高（CHL 中位線 10.5）｜近14日均線 3.0 球 / 10.0 角",
+        "summary": "讓球線 [+0.5/+1.0]｜主客和去水機率 27.6% / 22.6% / 49.8%｜角球預期偏高（CHL 中位線 10.5）｜近14日均線 3.5 球 / 10.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -4974,8 +4556,8 @@
             "direction": "細",
             "odds": 1.72,
             "fair_prob": 53.8,
-            "confidence": "WATCH",
-            "reason": "去水 53.8%"
+            "confidence": "MEDIUM",
+            "reason": "近況半場均 1.0 球 < 1.5"
           },
           "HIL": {
             "market": "HIL",
@@ -4984,18 +4566,18 @@
             "direction": "細",
             "odds": 1.71,
             "fair_prob": 54.0,
-            "confidence": "MEDIUM",
-            "reason": "近況均 3.0 球 < 中位線 3.5"
+            "confidence": "WATCH",
+            "reason": "去水 54.0%"
           },
           "FCH": {
             "market": "FCH",
             "market_ch": "半場角球大細",
             "line": "4.5",
-            "direction": "細",
-            "odds": 1.97,
-            "fair_prob": 46.9,
-            "confidence": "MEDIUM",
-            "reason": "近況半場均 3.33 角 < 4.5"
+            "direction": "大",
+            "odds": 1.74,
+            "fair_prob": 53.1,
+            "confidence": "WATCH",
+            "reason": "去水 53.1%"
           },
           "CHL": {
             "market": "CHL",
