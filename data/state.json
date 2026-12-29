@@ -1,19 +1,19 @@
 {
-  "last_checked_at": "2026-12-29T08:55:15.504323+00:00",
-  "last_report_at": "2026-12-29T08:55:15.504323+00:00",
+  "last_checked_at": "2026-12-29T09:52:27.925267+00:00",
+  "last_report_at": "2026-12-29T09:52:27.925267+00:00",
   "lines": {
     "FB0998": {
       "FHL": {
         "line": "1.5",
         "line_value": 1.5,
-        "high_odds": 2.45,
-        "low_odds": 1.48
+        "high_odds": 2.4,
+        "low_odds": 1.5
       },
       "HIL": {
         "line": "2.5",
         "line_value": 2.5,
-        "high_odds": 1.73,
-        "low_odds": 1.98
+        "high_odds": 1.69,
+        "low_odds": 2.04
       },
       "FCH": {
         "line": "4.5",
@@ -263,29 +263,17 @@
       }
     },
     "FB0990": {
-      "FHL": {
-        "line": "2.5",
-        "line_value": 2.5,
-        "high_odds": 3.15,
-        "low_odds": 1.3
-      },
       "HIL": {
         "line": "3.5",
         "line_value": 3.5,
-        "high_odds": 2.25,
-        "low_odds": 1.57
-      },
-      "FCH": {
-        "line": "3.5",
-        "line_value": 3.5,
-        "high_odds": 1.72,
-        "low_odds": 2.0
+        "high_odds": 1.77,
+        "low_odds": 1.93
       },
       "CHL": {
-        "line": "9.5",
-        "line_value": 9.5,
-        "high_odds": 1.88,
-        "low_odds": 1.82
+        "line": "11.5",
+        "line_value": 11.5,
+        "high_odds": 1.89,
+        "low_odds": 1.81
       }
     },
     "FB1036": {
@@ -508,22 +496,22 @@
       "FCH": {
         "line": "4.5",
         "line_value": 4.5,
-        "high_odds": 1.75,
-        "low_odds": 1.95
+        "high_odds": 1.71,
+        "low_odds": 2.01
       },
       "CHL": {
         "line": "10.5",
         "line_value": 10.5,
-        "high_odds": 1.91,
-        "low_odds": 1.79
+        "high_odds": 1.85,
+        "low_odds": 1.85
       }
     },
     "FB0980": {
       "FHL": {
         "line": "1.5",
         "line_value": 1.5,
-        "high_odds": 2.05,
-        "low_odds": 1.68
+        "high_odds": 2.1,
+        "low_odds": 1.65
       },
       "HIL": {
         "line": "3.5",
