@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T22:46:28.788040+00:00",
-  "updated_at_hkt": "2026-12-30 06:46 HKT",
+  "updated_at_utc": "2026-12-29T23:27:34.360765+00:00",
+  "updated_at_hkt": "2026-12-30 07:27 HKT",
   "mode": "check",
   "summary": {
     "total_matches": 32,
@@ -16,12 +16,12 @@
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "balanced",
-    "headline": "PitchPulse HK 期次焦點：33 場馬會數據掃描（均線 2.80 球 / 9.85 角）",
-    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 33 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.80 球及 9.85 個角球，屬「均衡節奏 / 聚焦個別盤口偏差」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
+    "headline": "PitchPulse HK 期次焦點：32 場馬會數據掃描（均線 2.75 球 / 9.90 角）",
+    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 32 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.75 球及 9.90 個角球，屬「均衡節奏 / 聚焦個別盤口偏差」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
     "key_drivers": [
-      "今期馬會共有 33 場開售「半/全場入球及角球大細」參考賽事。",
-      "全場入球平均中位線為 2.80 球，全場角球平均中位線為 9.85 個（均衡節奏 / 聚焦個別盤口偏差）。",
-      "偵測到 2 項盤口異動，焦點：賓菲加 vs 士砵亭 全場入球大細（大 2.33 → 2.07）。"
+      "今期馬會共有 32 場開售「半/全場入球及角球大細」參考賽事。",
+      "全場入球平均中位線為 2.75 球，全場角球平均中位線為 9.90 個（均衡節奏 / 聚焦個別盤口偏差）。",
+      "已整合 HAD / HDC / HHA 盤口數據交叉比對強弱差距、和局機率及半全場線位比例。"
     ],
     "picks": [
       {
@@ -41,19 +41,19 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1024",
-        "match": "伊蒂哈德 vs 艾塔亞文",
-        "tournament": "沙特職業聯賽",
-        "kickoff_hkt": "01/01 01:00",
+        "front_end_id": "FB1037",
+        "match": "葉士域治 vs 車路士",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "12/31 04:15",
         "market": "HIL",
         "market_ch": "全場入球大細",
-        "line": "2.5",
-        "direction": "大",
-        "odds": 1.6,
-        "fair_prob": 57.8,
-        "context_tag": "讓球 [-1.0] · 主62.5%/和21.5%/客16.0%",
+        "line": "3.5",
+        "direction": "細",
+        "odds": 1.53,
+        "fair_prob": 60.4,
+        "context_tag": "讓球 [+1.0] · 主19.1%/和22.2%/客58.7%",
         "confidence": "HIGH",
-        "thesis": "近況均總入球 8.0 高於中位線 2.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總入球 1.5 低於中位線 3.5；角球預期偏高（CHL 中位線 10.5）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -89,22 +89,6 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1037",
-        "match": "葉士域治 vs 車路士",
-        "tournament": "英格蘭超級聯賽",
-        "kickoff_hkt": "12/31 04:15",
-        "market": "HIL",
-        "market_ch": "全場入球大細",
-        "line": "3.5",
-        "direction": "細",
-        "odds": 1.53,
-        "fair_prob": 60.4,
-        "context_tag": "讓球 [+1.0] · 主19.1%/和22.2%/客58.7%",
-        "confidence": "HIGH",
-        "thesis": "近況均總入球 1.5 低於中位線 3.5；角球預期偏高（CHL 中位線 10.5）",
-        "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
-      },
-      {
         "front_end_id": "FB1054",
         "match": "金字塔FC vs 埃及國家銀行",
         "tournament": "盃賽",
@@ -118,6 +102,22 @@
         "context_tag": "讓球 [-1.0] · 主64.9%/和22.9%/客12.2%",
         "confidence": "HIGH",
         "thesis": "去水隱含機率 69.1%；半/全入球線比 0.60 偏高，市場預留早段入球空間",
+        "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
+      },
+      {
+        "front_end_id": "FB1042",
+        "match": "高雲地利 vs 賓福特",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "12/31 03:30",
+        "market": "HIL",
+        "market_ch": "全場入球大細",
+        "line": "3.5",
+        "direction": "細",
+        "odds": 1.52,
+        "fair_prob": 60.7,
+        "context_tag": "讓球 [+0.5/+1.0] · 主20.6%/和22.7%/客56.7%",
+        "confidence": "HIGH",
+        "thesis": "近況均總入球 2.0 低於中位線 3.5",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
