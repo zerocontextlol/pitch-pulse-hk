@@ -1,15 +1,5 @@
 [
   {
-    "updated_at_hkt": "2026-12-29 15:59 HKT",
-    "mode": "daily",
-    "tempo_outlook": "balanced",
-    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.60 球 / 9.98 角）",
-    "total_matches": 40,
-    "avg_hil": 2.6,
-    "avg_chl": 9.98,
-    "picks_count": 8
-  },
-  {
     "updated_at_hkt": "2026-12-29 16:55 HKT",
     "mode": "hourly",
     "tempo_outlook": "balanced",
@@ -476,6 +466,16 @@
     "headline": "PitchPulse HK 期次焦點：23 場馬會數據掃描（均線 2.72 球 / 9.82 角）",
     "total_matches": 23,
     "avg_hil": 2.72,
+    "avg_chl": 9.82,
+    "picks_count": 8
+  },
+  {
+    "updated_at_hkt": "2026-12-31 09:57 HKT",
+    "mode": "hourly",
+    "tempo_outlook": "balanced",
+    "headline": "PitchPulse HK 期次焦點：24 場馬會數據掃描（均線 2.71 球 / 9.82 角）",
+    "total_matches": 24,
+    "avg_hil": 2.71,
     "avg_chl": 9.82,
     "picks_count": 8
   }
