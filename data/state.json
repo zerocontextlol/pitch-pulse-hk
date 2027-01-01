@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2027-01-01T02:53:55.008496+00:00",
-  "last_report_at": "2027-01-01T02:53:55.008496+00:00",
+  "last_checked_at": "2027-01-01T03:54:22.773491+00:00",
+  "last_report_at": "2027-01-01T03:54:22.773491+00:00",
   "lines": {
     "FB1063": {
       "FHL": {
@@ -1032,14 +1032,14 @@
       "FCH": {
         "line": "4.5",
         "line_value": 4.5,
-        "high_odds": 1.79,
-        "low_odds": 1.91
+        "high_odds": 1.72,
+        "low_odds": 2.0
       },
       "CHL": {
         "line": "10.5",
         "line_value": 10.5,
-        "high_odds": 1.93,
-        "low_odds": 1.77
+        "high_odds": 1.87,
+        "low_odds": 1.83
       }
     }
   }
