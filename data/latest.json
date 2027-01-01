@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2027-01-01T08:51:14.207105+00:00",
-  "updated_at_hkt": "2027-01-01 16:51 HKT",
+  "updated_at_utc": "2027-01-01T09:49:37.542054+00:00",
+  "updated_at_hkt": "2027-01-01 17:49 HKT",
   "mode": "hourly",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 39,
     "live_matches": 1,
-    "shifts_count": 2,
+    "shifts_count": 1,
     "avg_fhl": 1.5,
-    "avg_hil": 2.95,
+    "avg_hil": 2.96,
     "avg_fch": 4.53,
-    "avg_chl": 10.07
+    "avg_chl": 9.96
   },
   "shifts": [
     {
@@ -18,27 +18,19 @@
       "match": "西悉尼流浪者 vs FC麥克阿瑟",
       "market": "HIL",
       "market_ch": "全場入球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 3.5 → 4.5"
-    },
-    {
-      "front_end_id": "FB1058",
-      "match": "西悉尼流浪者 vs FC麥克阿瑟",
-      "market": "CHL",
-      "market_ch": "全場角球大細",
-      "type": "LINE_MOVE",
-      "detail": "中位線 11.5 → 14.5"
+      "type": "ODDS_MOVE",
+      "detail": "大 1.75 → 5.15"
     }
   ],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
-    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.95 球 / 10.07 角）",
-    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.95 球及 10.07 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
+    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.96 球 / 9.96 角）",
+    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.96 球及 9.96 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
     "key_drivers": [
       "今期馬會共有 40 場開售「半/全場入球及角球大細」參考賽事。",
-      "全場入球平均中位線為 2.95 球，全場角球平均中位線為 10.07 個（偏快節奏 / 入球及角球預期較高）。",
-      "偵測到 2 項盤口異動，焦點：西悉尼流浪者 vs FC麥克阿瑟 全場入球大細（中位線 3.5 → 4.5）。"
+      "全場入球平均中位線為 2.96 球，全場角球平均中位線為 9.96 個（偏快節奏 / 入球及角球預期較高）。",
+      "偵測到 1 項盤口異動，焦點：西悉尼流浪者 vs FC麥克阿瑟 全場入球大細（大 1.75 → 5.15）。"
     ],
     "picks": [
       {
@@ -58,19 +50,19 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1141",
-        "match": "賓福特 vs 水晶宮",
-        "tournament": "英格蘭超級聯賽",
-        "kickoff_hkt": "01/02 23:00",
+        "front_end_id": "FB1058",
+        "match": "西悉尼流浪者 vs FC麥克阿瑟",
+        "tournament": "澳洲職業聯賽",
+        "kickoff_hkt": "01/01 16:00",
         "market": "HIL",
         "market_ch": "全場入球大細",
-        "line": "3.5",
+        "line": "4.5/5.0",
         "direction": "細",
-        "odds": 1.52,
-        "fair_prob": 60.7,
-        "context_tag": "讓球 [-0.5/-1.0] · 主57.9%/和22.4%/客19.7%",
+        "odds": 1.11,
+        "fair_prob": 82.3,
+        "context_tag": "",
         "confidence": "HIGH",
-        "thesis": "近況均總入球 2.0 低於中位線 3.5；角球預期偏高（CHL 中位線 10.5）",
+        "thesis": "近況均總入球 4.0 低於中位線 4.5/5.0",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -122,35 +114,35 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1064",
-        "match": "曼城 vs 熱刺",
+        "front_end_id": "FB1141",
+        "match": "賓福特 vs 水晶宮",
         "tournament": "英格蘭超級聯賽",
-        "kickoff_hkt": "01/04 00:30",
+        "kickoff_hkt": "01/02 23:00",
         "market": "HIL",
         "market_ch": "全場入球大細",
-        "line": "2.5",
+        "line": "3.5",
         "direction": "細",
-        "odds": 2.35,
-        "fair_prob": 39.3,
-        "context_tag": "讓球 [-0.5/-1.0] · 主58.2%/和22.4%/客19.4%",
+        "odds": 1.52,
+        "fair_prob": 60.7,
+        "context_tag": "讓球 [-0.5/-1.0] · 主57.9%/和22.4%/客19.7%",
         "confidence": "HIGH",
-        "thesis": "近況均總入球 1.5 低於中位線 2.5；半/全入球線比 0.60 偏高，早段入球空間大",
+        "thesis": "近況均總入球 2.0 低於中位線 3.5；角球預期偏高（CHL 中位線 10.5）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1058",
-        "match": "西悉尼流浪者 vs FC麥克阿瑟",
-        "tournament": "澳洲職業聯賽",
-        "kickoff_hkt": "01/01 16:00",
+        "front_end_id": "FB1122",
+        "match": "利物浦 vs 高雲地利",
+        "tournament": "英格蘭超級聯賽",
+        "kickoff_hkt": "01/02 23:00",
         "market": "CHL",
         "market_ch": "全場角球大細",
-        "line": "14.5",
+        "line": "11.5",
         "direction": "細",
-        "odds": 1.74,
-        "fair_prob": 53.1,
-        "context_tag": "讓球 [-1.0/-1.5] · 主76.1%/和17.3%/客6.5%",
+        "odds": 1.59,
+        "fair_prob": 58.0,
+        "context_tag": "讓球 [-2.0] · 主78.5%/和13.4%/客8.1%",
         "confidence": "HIGH",
-        "thesis": "近況均總角球 10.5 低於中位線 14.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總角球 10.25 低於中位線 11.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -5805,7 +5797,7 @@
       "front_end_id": "FB1058",
       "kickoff_iso": "2027-01-01T16:00:00.000+08:00",
       "kickoff_hkt": "01/01 16:00",
-      "status": "FIRSTHALFCOMPLETED",
+      "status": "SECONDHALF",
       "tier": 2,
       "tier_label": "澳洲職業聯賽",
       "tournament_ch": "澳洲職業聯賽",
@@ -5816,54 +5808,19 @@
       "away_en": "Macarthur FC",
       "markets": {
         "HIL": {
-          "line": "4.5",
-          "line_value": 4.5,
-          "high_odds": 1.75,
-          "low_odds": 1.95,
-          "high_prob": 52.7,
-          "low_prob": 47.3,
-          "overround": 8.42,
+          "line": "4.5/5.0",
+          "line_value": 4.75,
+          "high_odds": 5.15,
+          "low_odds": 1.11,
+          "high_prob": 17.7,
+          "low_prob": 82.3,
+          "overround": 9.51,
           "inplay": true,
-          "alt_lines_count": 9
-        },
-        "CHL": {
-          "line": "14.5",
-          "line_value": 14.5,
-          "high_odds": 1.97,
-          "low_odds": 1.74,
-          "high_prob": 46.9,
-          "low_prob": 53.1,
-          "overround": 8.23,
-          "inplay": true,
-          "alt_lines_count": 8
+          "alt_lines_count": 10
         }
       },
-      "context": {
-        "HAD": {
-          "home_odds": 1.16,
-          "draw_odds": 5.1,
-          "away_odds": 13.5,
-          "home_prob": 76.1,
-          "draw_prob": 17.3,
-          "away_prob": 6.5
-        },
-        "HDC": {
-          "line": "-1.0/-1.5",
-          "line_value": -1.25,
-          "home_odds": 1.79,
-          "away_odds": 1.94
-        },
-        "HHA": {
-          "line": "-2.0",
-          "home_odds": 4.3,
-          "draw_odds": 3.25,
-          "away_odds": 1.66
-        }
-      },
-      "market_signals": [
-        "強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "角球預期偏高（CHL 中位線 14.5）"
-      ],
+      "context": {},
+      "market_signals": [],
       "metrics": {
         "goals_ht_ft_ratio": null,
         "corners_ht_ft_ratio": null,
@@ -5873,38 +5830,28 @@
         "proj_ht_corners": 6.0,
         "sample_goals": 2,
         "sample_corners": 2,
-        "goals_delta": -0.5,
-        "corners_delta": -4.0
+        "goals_delta": -0.75,
+        "corners_delta": null
       },
       "live": {
-        "home_score": 2,
+        "home_score": 3,
         "away_score": 1,
-        "corners": 9,
-        "home_corners": 8,
-        "away_corners": 1
+        "corners": 14,
+        "home_corners": 12,
+        "away_corners": 2
       },
       "analysis": {
-        "summary": "讓球線 [-1.0/-1.5]｜主客和去水機率 76.1% / 17.3% / 6.5%｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 4.0 球 / 10.5 角",
+        "summary": "近14日均線 4.0 球 / 10.5 角",
         "recommendations": {
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
-            "line": "4.5",
+            "line": "4.5/5.0",
             "direction": "細",
-            "odds": 1.95,
-            "fair_prob": 47.3,
-            "confidence": "MEDIUM",
-            "reason": "近況均 4.0 球 < 中位線 4.5"
-          },
-          "CHL": {
-            "market": "CHL",
-            "market_ch": "全場角球大細",
-            "line": "14.5",
-            "direction": "細",
-            "odds": 1.74,
-            "fair_prob": 53.1,
+            "odds": 1.11,
+            "fair_prob": 82.3,
             "confidence": "HIGH",
-            "reason": "近況均 10.5 角 < 中位線 14.5"
+            "reason": "近況均 4.0 球 < 中位線 4.5/5.0"
           }
         }
       }
