@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T23:05:19.302798+00:00",
-  "updated_at_hkt": "2027-01-02 07:05 HKT",
+  "updated_at_utc": "2027-01-01T23:43:41.233793+00:00",
+  "updated_at_hkt": "2027-01-02 07:43 HKT",
   "mode": "check",
   "summary": {
     "total_matches": 40,
@@ -5657,33 +5657,33 @@
         "FHL": {
           "line": "1.5",
           "line_value": 1.5,
-          "high_odds": 1.94,
-          "low_odds": 1.76,
-          "high_prob": 47.6,
-          "low_prob": 52.4,
-          "overround": 8.36,
+          "high_odds": 1.92,
+          "low_odds": 1.78,
+          "high_prob": 48.1,
+          "low_prob": 51.9,
+          "overround": 8.26,
           "inplay": true,
           "alt_lines_count": 3
         },
         "HIL": {
           "line": "3.5",
           "line_value": 3.5,
-          "high_odds": 1.93,
-          "low_odds": 1.77,
-          "high_prob": 47.8,
-          "low_prob": 52.2,
-          "overround": 8.31,
+          "high_odds": 1.89,
+          "low_odds": 1.81,
+          "high_prob": 48.9,
+          "low_prob": 51.1,
+          "overround": 8.16,
           "inplay": true,
           "alt_lines_count": 3
         },
         "FCH": {
           "line": "5.5",
           "line_value": 5.5,
-          "high_odds": 2.35,
-          "low_odds": 1.52,
-          "high_prob": 39.3,
-          "low_prob": 60.7,
-          "overround": 8.34,
+          "high_odds": 2.3,
+          "low_odds": 1.54,
+          "high_prob": 40.1,
+          "low_prob": 59.9,
+          "overround": 8.41,
           "inplay": true,
           "alt_lines_count": 3
         },
@@ -5701,12 +5701,12 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 1.74,
-          "draw_odds": 3.9,
-          "away_odds": 3.3,
-          "home_prob": 50.7,
-          "draw_prob": 22.6,
-          "away_prob": 26.7
+          "home_odds": 1.75,
+          "draw_odds": 3.95,
+          "away_odds": 3.25,
+          "home_prob": 50.5,
+          "draw_prob": 22.4,
+          "away_prob": 27.2
         },
         "HDC": {
           "line": "-0.5/-1.0",
@@ -5716,9 +5716,9 @@
         },
         "HHA": {
           "line": "-1.0",
-          "home_odds": 2.85,
+          "home_odds": 2.88,
           "draw_odds": 3.9,
-          "away_odds": 1.87
+          "away_odds": 1.86
         }
       },
       "market_signals": [
@@ -5738,15 +5738,15 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 50.7% / 22.6% / 26.7%｜角球預期偏高（CHL 中位線 11.5）｜近14日均線 4.5 球 / 12.5 角",
+        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 50.5% / 22.4% / 27.2%｜角球預期偏高（CHL 中位線 11.5）｜近14日均線 4.5 球 / 12.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
             "market_ch": "半場入球大細",
             "line": "1.5",
             "direction": "大",
-            "odds": 1.94,
-            "fair_prob": 47.6,
+            "odds": 1.92,
+            "fair_prob": 48.1,
             "confidence": "MEDIUM",
             "reason": "近況半場均 2.5 球 > 1.5"
           },
@@ -5755,8 +5755,8 @@
             "market_ch": "全場入球大細",
             "line": "3.5",
             "direction": "大",
-            "odds": 1.93,
-            "fair_prob": 47.8,
+            "odds": 1.89,
+            "fair_prob": 48.9,
             "confidence": "MEDIUM",
             "reason": "近況均 4.5 球 > 中位線 3.5"
           },
@@ -5765,8 +5765,8 @@
             "market_ch": "半場角球大細",
             "line": "5.5",
             "direction": "細",
-            "odds": 1.52,
-            "fair_prob": 60.7,
+            "odds": 1.54,
+            "fair_prob": 59.9,
             "confidence": "HIGH",
             "reason": "近況半場均 4.5 角 < 5.5"
           },
