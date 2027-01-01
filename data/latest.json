@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2027-01-01T21:06:20.618777+00:00",
-  "updated_at_hkt": "2027-01-02 05:06 HKT",
+  "updated_at_utc": "2027-01-01T21:45:47.263856+00:00",
+  "updated_at_hkt": "2027-01-02 05:45 HKT",
   "mode": "check",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 39,
     "live_matches": 1,
-    "shifts_count": 1,
+    "shifts_count": 2,
     "avg_fhl": 1.5,
     "avg_hil": 2.98,
     "avg_fch": 4.55,
-    "avg_chl": 10.03
+    "avg_chl": 10.05
   },
   "shifts": [
     {
@@ -18,19 +18,27 @@
       "match": "列斯聯 vs 愛華頓",
       "market": "HIL",
       "market_ch": "全場入球大細",
+      "type": "ODDS_MOVE",
+      "detail": "大 2.35 → 4.30"
+    },
+    {
+      "front_end_id": "FB1063",
+      "match": "列斯聯 vs 愛華頓",
+      "market": "CHL",
+      "market_ch": "全場角球大細",
       "type": "LINE_MOVE",
-      "detail": "中位線 2.5 → 4.5"
+      "detail": "中位線 10.5 → 11.5"
     }
   ],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
-    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.98 球 / 10.03 角）",
-    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.98 球及 10.03 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
+    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.98 球 / 10.05 角）",
+    "executive_summary": "根據香港賽馬會最新 GraphQL 開售數據，目前共整理 40 場涵蓋半/全場入球與角球大細（FHL / HIL / FCH / CHL）的賽事。整體均線為 2.98 球及 10.05 個角球，屬「偏快節奏 / 入球及角球預期較高」。以下重點篩選結合 HAD/HDC/HHA 盤口交叉訊號、去水隱含機率、半全場線位比例及近 14 日馬會賽果統計。",
     "key_drivers": [
       "今期馬會共有 40 場開售「半/全場入球及角球大細」參考賽事。",
-      "全場入球平均中位線為 2.98 球，全場角球平均中位線為 10.03 個（偏快節奏 / 入球及角球預期較高）。",
-      "偵測到 1 項盤口異動，焦點：列斯聯 vs 愛華頓 全場入球大細（中位線 2.5 → 4.5）。"
+      "全場入球平均中位線為 2.98 球，全場角球平均中位線為 10.05 個（偏快節奏 / 入球及角球預期較高）。",
+      "偵測到 2 項盤口異動，焦點：列斯聯 vs 愛華頓 全場入球大細（大 2.35 → 4.30）。"
     ],
     "picks": [
       {
@@ -56,13 +64,13 @@
         "kickoff_hkt": "01/02 04:00",
         "market": "HIL",
         "market_ch": "全場入球大細",
-        "line": "4.5",
+        "line": "4.5/5.0",
         "direction": "細",
-        "odds": 1.52,
-        "fair_prob": 60.7,
-        "context_tag": "讓球 [-3.0/-3.5]",
+        "odds": 1.16,
+        "fair_prob": 78.8,
+        "context_tag": "讓球 [-2.0]",
         "confidence": "HIGH",
-        "thesis": "近況均總入球 1.75 低於中位線 4.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總入球 1.75 低於中位線 4.5/5.0；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -82,19 +90,19 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1123",
-        "match": "白禮頓 vs 曼聯",
+        "front_end_id": "FB1063",
+        "match": "列斯聯 vs 愛華頓",
         "tournament": "英格蘭超級聯賽",
-        "kickoff_hkt": "01/02 20:30",
+        "kickoff_hkt": "01/02 04:00",
         "market": "CHL",
         "market_ch": "全場角球大細",
-        "line": "10.5",
+        "line": "11.5",
         "direction": "細",
-        "odds": 1.64,
-        "fair_prob": 56.4,
-        "context_tag": "讓球 [-0.5/-1.0] · 主51.6%/和23.4%/客25.0%",
+        "odds": 1.32,
+        "fair_prob": 69.8,
+        "context_tag": "讓球 [-2.0]",
         "confidence": "HIGH",
-        "thesis": "近況均總角球 7.25 低於中位線 10.5；角球預期偏高（CHL 中位線 10.5）",
+        "thesis": "近況均總角球 8.75 低於中位線 11.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -130,19 +138,19 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1122",
-        "match": "利物浦 vs 高雲地利",
+        "front_end_id": "FB1123",
+        "match": "白禮頓 vs 曼聯",
         "tournament": "英格蘭超級聯賽",
-        "kickoff_hkt": "01/02 23:00",
+        "kickoff_hkt": "01/02 20:30",
         "market": "CHL",
         "market_ch": "全場角球大細",
-        "line": "11.5",
+        "line": "10.5",
         "direction": "細",
-        "odds": 1.59,
-        "fair_prob": 58.0,
-        "context_tag": "讓球 [-2.0] · 主78.8%/和13.2%/客8.0%",
+        "odds": 1.64,
+        "fair_prob": 56.4,
+        "context_tag": "讓球 [-0.5/-1.0] · 主51.6%/和23.4%/客25.0%",
         "confidence": "HIGH",
-        "thesis": "近況均總角球 10.25 低於中位線 11.5；強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
+        "thesis": "近況均總角球 7.25 低於中位線 10.5；角球預期偏高（CHL 中位線 10.5）",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
@@ -184,45 +192,45 @@
       "away_en": "Everton",
       "markets": {
         "HIL": {
-          "line": "4.5",
-          "line_value": 4.5,
-          "high_odds": 2.35,
-          "low_odds": 1.52,
-          "high_prob": 39.3,
-          "low_prob": 60.7,
-          "overround": 8.34,
+          "line": "4.5/5.0",
+          "line_value": 4.75,
+          "high_odds": 4.3,
+          "low_odds": 1.16,
+          "high_prob": 21.2,
+          "low_prob": 78.8,
+          "overround": 9.46,
           "inplay": true,
-          "alt_lines_count": 10
+          "alt_lines_count": 11
         },
         "CHL": {
-          "line": "10.5",
-          "line_value": 10.5,
-          "high_odds": 1.86,
-          "low_odds": 1.84,
-          "high_prob": 49.7,
-          "low_prob": 50.3,
-          "overround": 8.11,
+          "line": "11.5",
+          "line_value": 11.5,
+          "high_odds": 3.05,
+          "low_odds": 1.32,
+          "high_prob": 30.2,
+          "low_prob": 69.8,
+          "overround": 8.54,
           "inplay": true,
           "alt_lines_count": 7
         }
       },
       "context": {
         "HDC": {
-          "line": "-3.0/-3.5",
-          "line_value": -3.25,
-          "home_odds": 1.86,
-          "away_odds": 1.86
+          "line": "-2.0",
+          "line_value": -2.0,
+          "home_odds": 1.44,
+          "away_odds": 2.61
         },
         "HHA": {
-          "line": "-4.0",
-          "home_odds": 5.3,
-          "draw_odds": 3.14,
-          "away_odds": 1.58
+          "line": "-3.0",
+          "home_odds": 40.0,
+          "draw_odds": 4.35,
+          "away_odds": 1.13
         }
       },
       "market_signals": [
         "強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）",
-        "角球預期偏高（CHL 中位線 10.5）"
+        "角球預期偏高（CHL 中位線 11.5）"
       ],
       "metrics": {
         "goals_ht_ft_ratio": null,
@@ -233,38 +241,38 @@
         "proj_ht_corners": 5.0,
         "sample_goals": 3,
         "sample_corners": 3,
-        "goals_delta": -2.75,
-        "corners_delta": -1.75
+        "goals_delta": -3.0,
+        "corners_delta": -2.75
       },
       "live": {
         "home_score": 3,
-        "away_score": 0,
-        "corners": 6,
-        "home_corners": 5,
+        "away_score": 1,
+        "corners": 10,
+        "home_corners": 9,
         "away_corners": 1
       },
       "analysis": {
-        "summary": "讓球線 [-3.0/-3.5]｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 1.75 球 / 8.75 角",
+        "summary": "讓球線 [-2.0]｜強弱壓迫局（主隊優勢），弱隊低位防守易帶動角球（留意 FCH/CHL 偏大）｜近14日均線 1.75 球 / 8.75 角",
         "recommendations": {
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
-            "line": "4.5",
+            "line": "4.5/5.0",
             "direction": "細",
-            "odds": 1.52,
-            "fair_prob": 60.7,
+            "odds": 1.16,
+            "fair_prob": 78.8,
             "confidence": "HIGH",
-            "reason": "近況均 1.75 球 < 中位線 4.5"
+            "reason": "近況均 1.75 球 < 中位線 4.5/5.0"
           },
           "CHL": {
             "market": "CHL",
             "market_ch": "全場角球大細",
-            "line": "10.5",
+            "line": "11.5",
             "direction": "細",
-            "odds": 1.84,
-            "fair_prob": 50.3,
-            "confidence": "WATCH",
-            "reason": "近況均 8.75 角 < 中位線 10.5"
+            "odds": 1.32,
+            "fair_prob": 69.8,
+            "confidence": "HIGH",
+            "reason": "近況均 8.75 角 < 中位線 11.5"
           }
         }
       }

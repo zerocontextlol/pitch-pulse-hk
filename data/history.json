@@ -1,15 +1,5 @@
 [
   {
-    "updated_at_hkt": "2026-12-31 06:09 HKT",
-    "mode": "check",
-    "tempo_outlook": "high-tempo",
-    "headline": "PitchPulse HK 期次焦點：24 場馬會數據掃描（均線 2.89 球 / 10.07 角）",
-    "total_matches": 24,
-    "avg_hil": 2.89,
-    "avg_chl": 10.07,
-    "picks_count": 8
-  },
-  {
     "updated_at_hkt": "2026-12-31 07:28 HKT",
     "mode": "check",
     "tempo_outlook": "balanced",
@@ -477,6 +467,16 @@
     "total_matches": 40,
     "avg_hil": 2.98,
     "avg_chl": 10.03,
+    "picks_count": 8
+  },
+  {
+    "updated_at_hkt": "2027-01-02 05:45 HKT",
+    "mode": "check",
+    "tempo_outlook": "high-tempo",
+    "headline": "PitchPulse HK 期次焦點：40 場馬會數據掃描（均線 2.98 球 / 10.05 角）",
+    "total_matches": 40,
+    "avg_hil": 2.98,
+    "avg_chl": 10.05,
     "picks_count": 8
   }
 ]
