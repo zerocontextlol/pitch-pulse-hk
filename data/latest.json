@@ -1,27 +1,18 @@
 {
-  "updated_at_utc": "2027-01-01T17:13:24.139046+00:00",
-  "updated_at_hkt": "2027-01-02 01:13 HKT",
-  "mode": "daily",
+  "updated_at_utc": "2027-01-01T17:24:43.417082+00:00",
+  "updated_at_hkt": "2027-01-02 01:24 HKT",
+  "mode": "check",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 39,
     "live_matches": 0,
-    "shifts_count": 1,
+    "shifts_count": 0,
     "avg_fhl": 1.5,
     "avg_hil": 2.9,
     "avg_fch": 4.53,
     "avg_chl": 9.95
   },
-  "shifts": [
-    {
-      "front_end_id": "FB1063",
-      "match": "列斯聯 vs 愛華頓",
-      "market": "FHL",
-      "market_ch": "半場入球大細",
-      "type": "ODDS_MOVE",
-      "detail": "大 2.98 → 2.85"
-    }
-  ],
+  "shifts": [],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
@@ -1631,22 +1622,22 @@
         "FHL": {
           "line": "1.5",
           "line_value": 1.5,
-          "high_odds": 2.92,
-          "low_odds": 1.34,
-          "high_prob": 31.5,
-          "low_prob": 68.5,
-          "overround": 8.87,
+          "high_odds": 2.98,
+          "low_odds": 1.33,
+          "high_prob": 30.9,
+          "low_prob": 69.1,
+          "overround": 8.75,
           "inplay": true,
           "alt_lines_count": 3
         },
         "HIL": {
           "line": "2.5",
           "line_value": 2.5,
-          "high_odds": 2.08,
-          "low_odds": 1.66,
-          "high_prob": 44.4,
-          "low_prob": 55.6,
-          "overround": 8.32,
+          "high_odds": 2.17,
+          "low_odds": 1.61,
+          "high_prob": 42.6,
+          "low_prob": 57.4,
+          "overround": 8.19,
           "inplay": true,
           "alt_lines_count": 3
         },
@@ -1676,11 +1667,11 @@
       "context": {
         "HAD": {
           "home_odds": 1.85,
-          "draw_odds": 3.15,
-          "away_odds": 3.7,
-          "home_prob": 47.9,
-          "draw_prob": 28.1,
-          "away_prob": 24.0
+          "draw_odds": 3.1,
+          "away_odds": 3.75,
+          "home_prob": 47.8,
+          "draw_prob": 28.6,
+          "away_prob": 23.6
         },
         "HDC": {
           "line": "0.0/-0.5",
@@ -1696,7 +1687,7 @@
         }
       },
       "market_signals": [
-        "均勢膠著局（和局去水機率 28.1%），留意上半場試探（FHL 偏細）",
+        "均勢膠著局（和局去水機率 28.6%），留意上半場試探（FHL 偏細）",
         "半/全入球線比 0.60 偏高，早段入球空間大"
       ],
       "metrics": {
@@ -1713,27 +1704,27 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 47.9% / 28.1% / 24.0%｜均勢膠著局（和局去水機率 28.1%），留意上半場試探（FHL 偏細）｜近14日均線 2.75 球 / 7.75 角",
+        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 47.8% / 28.6% / 23.6%｜均勢膠著局（和局去水機率 28.6%），留意上半場試探（FHL 偏細）｜近14日均線 2.75 球 / 7.75 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
             "market_ch": "半場入球大細",
             "line": "1.5",
             "direction": "細",
-            "odds": 1.34,
-            "fair_prob": 68.5,
+            "odds": 1.33,
+            "fair_prob": 69.1,
             "confidence": "HIGH",
-            "reason": "去水 68.5%；半/全線比 0.60 偏高"
+            "reason": "去水 69.1%；半/全線比 0.60 偏高"
           },
           "HIL": {
             "market": "HIL",
             "market_ch": "全場入球大細",
             "line": "2.5",
             "direction": "細",
-            "odds": 1.66,
-            "fair_prob": 55.6,
+            "odds": 1.61,
+            "fair_prob": 57.4,
             "confidence": "MEDIUM",
-            "reason": "去水 55.6%"
+            "reason": "去水 57.4%"
           },
           "FCH": {
             "market": "FCH",
@@ -5837,7 +5828,7 @@
           "high_prob": 47.3,
           "low_prob": 52.7,
           "overround": 8.42,
-          "inplay": false,
+          "inplay": true,
           "alt_lines_count": 3
         },
         "CHL": {
@@ -5848,7 +5839,7 @@
           "high_prob": 50.8,
           "low_prob": 49.2,
           "overround": 8.14,
-          "inplay": false,
+          "inplay": true,
           "alt_lines_count": 4
         }
       },
