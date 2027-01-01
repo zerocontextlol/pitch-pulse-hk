@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-01T00:02:12.922972+00:00",
-  "updated_at_hkt": "2027-01-01 08:02 HKT",
-  "mode": "check",
+  "updated_at_utc": "2027-01-01T00:58:58.395107+00:00",
+  "updated_at_hkt": "2027-01-01 08:58 HKT",
+  "mode": "hourly",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 39,
@@ -5801,11 +5801,11 @@
         "FHL": {
           "line": "1.5",
           "line_value": 1.5,
-          "high_odds": 2.12,
-          "low_odds": 1.64,
-          "high_prob": 43.6,
-          "low_prob": 56.4,
-          "overround": 8.15,
+          "high_odds": 2.13,
+          "low_odds": 1.63,
+          "high_prob": 43.4,
+          "low_prob": 56.6,
+          "overround": 8.3,
           "inplay": true,
           "alt_lines_count": 3
         },
@@ -5845,24 +5845,24 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 1.96,
+          "home_odds": 2.0,
           "draw_odds": 3.55,
-          "away_odds": 2.92,
-          "home_prob": 45.0,
+          "away_odds": 2.84,
+          "home_prob": 44.1,
           "draw_prob": 24.8,
-          "away_prob": 30.2
+          "away_prob": 31.1
         },
         "HDC": {
           "line": "0.0/-0.5",
           "line_value": -0.25,
-          "home_odds": 1.82,
-          "away_odds": 1.95
+          "home_odds": 1.87,
+          "away_odds": 1.89
         },
         "HHA": {
           "line": "-1.0",
-          "home_odds": 3.45,
-          "draw_odds": 3.95,
-          "away_odds": 1.67
+          "home_odds": 3.55,
+          "draw_odds": 4.0,
+          "away_odds": 1.64
         }
       },
       "market_signals": [
@@ -5883,16 +5883,16 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 45.0% / 24.8% / 30.2%｜開放對攻訊號：讓球貼近但入球線偏高（≥3.0）｜近14日均線 3.0 球 / 11.5 角",
+        "summary": "讓球線 [0.0/-0.5]｜主客和去水機率 44.1% / 24.8% / 31.1%｜開放對攻訊號：讓球貼近但入球線偏高（≥3.0）｜近14日均線 3.0 球 / 11.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
             "market_ch": "半場入球大細",
             "line": "1.5",
             "direction": "細",
-            "odds": 1.64,
-            "fair_prob": 56.4,
-            "confidence": "MEDIUM",
+            "odds": 1.63,
+            "fair_prob": 56.6,
+            "confidence": "HIGH",
             "reason": "近況半場均 1.0 球 < 1.5"
           },
           "HIL": {
