@@ -1,18 +1,27 @@
 {
-  "updated_at_utc": "2027-01-01T23:43:41.233793+00:00",
-  "updated_at_hkt": "2027-01-02 07:43 HKT",
+  "updated_at_utc": "2027-01-02T00:17:18.338073+00:00",
+  "updated_at_hkt": "2027-01-02 08:17 HKT",
   "mode": "check",
   "summary": {
     "total_matches": 40,
     "tier1_matches": 38,
     "live_matches": 0,
-    "shifts_count": 0,
+    "shifts_count": 1,
     "avg_fhl": 1.5,
     "avg_hil": 2.92,
     "avg_fch": 4.55,
     "avg_chl": 9.97
   },
-  "shifts": [],
+  "shifts": [
+    {
+      "front_end_id": "FB1113",
+      "match": "華歷簡奴 vs 馬德里體育會",
+      "market": "CHL",
+      "market_ch": "全場角球大細",
+      "type": "ODDS_MOVE",
+      "detail": "大 2.17 → 2.02"
+    }
+  ],
   "report": {
     "source": "rule_based_quant",
     "tempo_outlook": "high-tempo",
@@ -21,7 +30,7 @@
     "key_drivers": [
       "今期馬會共有 40 場開售「半/全場入球及角球大細」參考賽事。",
       "全場入球平均中位線為 2.92 球，全場角球平均中位線為 9.97 個（偏快節奏 / 入球及角球預期較高）。",
-      "已整合 HAD / HDC / HHA 盤口數據交叉比對強弱差距、和局機率及半全場線位比例。"
+      "偵測到 1 項盤口異動，焦點：華歷簡奴 vs 馬德里體育會 全場角球大細（大 2.17 → 2.02）。"
     ],
     "picks": [
       {
@@ -137,19 +146,19 @@
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       },
       {
-        "front_end_id": "FB1059",
-        "match": "威靈頓鳳凰 vs 紐卡素噴射機",
-        "tournament": "澳洲職業聯賽",
-        "kickoff_hkt": "01/02 12:00",
+        "front_end_id": "FB1104",
+        "match": "蒙沙 vs AC米蘭",
+        "tournament": "意大利甲組聯賽",
+        "kickoff_hkt": "01/03 03:45",
         "market": "FCH",
         "market_ch": "半場角球大細",
-        "line": "5.5",
-        "direction": "細",
-        "odds": 1.52,
-        "fair_prob": 60.7,
-        "context_tag": "讓球 [-0.5/-1.0] · 主50.7%/和22.6%/客26.7%",
+        "line": "3.5",
+        "direction": "大",
+        "odds": 1.61,
+        "fair_prob": 57.4,
+        "context_tag": "讓球 [+0.5/+1.0] · 主21.5%/和25.2%/客53.2%",
         "confidence": "HIGH",
-        "thesis": "去水隱含機率 60.7%；角球預期偏高（CHL 中位線 11.5）",
+        "thesis": "去水隱含機率 57.4%；半/全角球線比 0.41 偏低",
         "invalidation": "留意臨場正選輪換、早段紅牌或盃賽保守開局"
       }
     ],
@@ -488,22 +497,22 @@
         "FCH": {
           "line": "4.5",
           "line_value": 4.5,
-          "high_odds": 1.87,
-          "low_odds": 1.83,
-          "high_prob": 49.5,
-          "low_prob": 50.5,
-          "overround": 8.12,
+          "high_odds": 1.8,
+          "low_odds": 1.9,
+          "high_prob": 51.4,
+          "low_prob": 48.6,
+          "overround": 8.19,
           "inplay": true,
           "alt_lines_count": 3
         },
         "CHL": {
           "line": "10.5",
           "line_value": 10.5,
-          "high_odds": 2.17,
-          "low_odds": 1.61,
-          "high_prob": 42.6,
-          "low_prob": 57.4,
-          "overround": 8.19,
+          "high_odds": 2.02,
+          "low_odds": 1.7,
+          "high_prob": 45.7,
+          "low_prob": 54.3,
+          "overround": 8.33,
           "inplay": true,
           "alt_lines_count": 3
         }
@@ -574,21 +583,21 @@
             "market": "FCH",
             "market_ch": "半場角球大細",
             "line": "4.5",
-            "direction": "細",
-            "odds": 1.83,
-            "fair_prob": 50.5,
+            "direction": "大",
+            "odds": 1.8,
+            "fair_prob": 51.4,
             "confidence": "WATCH",
-            "reason": "去水 50.5%"
+            "reason": "去水 51.4%"
           },
           "CHL": {
             "market": "CHL",
             "market_ch": "全場角球大細",
             "line": "10.5",
             "direction": "細",
-            "odds": 1.61,
-            "fair_prob": 57.4,
-            "confidence": "MEDIUM",
-            "reason": "去水 57.4%"
+            "odds": 1.7,
+            "fair_prob": 54.3,
+            "confidence": "WATCH",
+            "reason": "去水 54.3%"
           }
         }
       }
