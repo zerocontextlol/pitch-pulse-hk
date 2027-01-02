@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T01:54:43.092803+00:00",
-  "updated_at_hkt": "2027-01-02 09:54 HKT",
+  "updated_at_utc": "2027-01-02T02:46:56.259065+00:00",
+  "updated_at_hkt": "2027-01-02 10:46 HKT",
   "mode": "hourly",
   "summary": {
     "total_matches": 40,
@@ -5668,10 +5668,10 @@
         "HIL": {
           "line": "3.5",
           "line_value": 3.5,
-          "high_odds": 1.86,
-          "low_odds": 1.84,
-          "high_prob": 49.7,
-          "low_prob": 50.3,
+          "high_odds": 1.85,
+          "low_odds": 1.85,
+          "high_prob": 50.0,
+          "low_prob": 50.0,
           "overround": 8.11,
           "inplay": true,
           "alt_lines_count": 3
@@ -5701,24 +5701,24 @@
       },
       "context": {
         "HAD": {
-          "home_odds": 1.65,
+          "home_odds": 1.63,
           "draw_odds": 4.05,
-          "away_odds": 3.55,
-          "home_prob": 53.4,
+          "away_odds": 3.65,
+          "home_prob": 54.1,
           "draw_prob": 21.8,
-          "away_prob": 24.8
+          "away_prob": 24.2
         },
         "HDC": {
           "line": "-0.5/-1.0",
           "line_value": -0.75,
-          "home_odds": 1.93,
-          "away_odds": 1.83
+          "home_odds": 1.91,
+          "away_odds": 1.85
         },
         "HHA": {
           "line": "-1.0",
-          "home_odds": 2.64,
-          "draw_odds": 3.85,
-          "away_odds": 1.99
+          "home_odds": 2.56,
+          "draw_odds": 3.9,
+          "away_odds": 2.02
         }
       },
       "market_signals": [
@@ -5738,7 +5738,7 @@
       },
       "live": null,
       "analysis": {
-        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 53.4% / 21.8% / 24.8%｜角球預期偏高（CHL 中位線 11.5）｜近14日均線 4.5 球 / 12.5 角",
+        "summary": "讓球線 [-0.5/-1.0]｜主客和去水機率 54.1% / 21.8% / 24.2%｜角球預期偏高（CHL 中位線 11.5）｜近14日均線 4.5 球 / 12.5 角",
         "recommendations": {
           "FHL": {
             "market": "FHL",
@@ -5755,8 +5755,8 @@
             "market_ch": "全場入球大細",
             "line": "3.5",
             "direction": "大",
-            "odds": 1.86,
-            "fair_prob": 49.7,
+            "odds": 1.85,
+            "fair_prob": 50.0,
             "confidence": "MEDIUM",
             "reason": "近況均 4.5 球 > 中位線 3.5"
           },
